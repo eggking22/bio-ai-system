@@ -6,7 +6,7 @@ from typing import List, Optional, Dict
 from datetime import datetime
 
 from app.db.database import get_db
-from app.models.question import Question, QualityLevel, QuestionSource, DifficultyLevel
+from app.models.question import Question, QualityLevel, QuestionSource, DifficultyLevel, ReviewStatus
 from app.models.node import QuestionNode
 from app.services.classifier_service import get_classifier
 from app.utils.json_utils import serialize_json, deserialize_json
@@ -85,6 +85,7 @@ async def import_question(
             confidence = "high"  # 手动指定视为高置信度
 
         # 创建题目记录
+        # 手动录入的题目默认审核通过
         question = Question(
             content=req.content,
             options=req.options,
@@ -93,7 +94,8 @@ async def import_question(
             quality_level=req.quality_level or QualityLevel.LOW,
             difficulty=req.difficulty or DifficultyLevel.MEDIUM,
             source=req.source or QuestionSource.MANUAL,
-            source_metadata=serialize_json(req.source_metadata)
+            source_metadata=serialize_json(req.source_metadata),
+            review_status=ReviewStatus.APPROVED  # 手动录入默认已审核
         )
 
         db.add(question)

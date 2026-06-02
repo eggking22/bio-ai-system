@@ -1,5 +1,7 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.templating import Jinja2Templates
+from fastapi.staticfiles import StaticFiles
 from loguru import logger
 import sys
 
@@ -11,6 +13,9 @@ from app.routers.questions import router as questions_router
 from app.routers.import_router import router as import_router
 from app.routers.nodes import router as nodes_router
 from app.routers.exams import router as exams_router
+from app.routers.word_import import router as word_import_router
+from app.routers.review import router as review_router
+from app.routers.admin import router as admin_router
 from app.db.database import init_db
 
 logger.remove()
@@ -30,6 +35,9 @@ app.include_router(questions_router)
 app.include_router(import_router)
 app.include_router(nodes_router)
 app.include_router(exams_router)
+app.include_router(word_import_router)
+app.include_router(review_router)
+app.include_router(admin_router)
 
 @app.get("/")
 async def root():

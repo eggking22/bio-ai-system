@@ -36,6 +36,13 @@ class CognitiveLevel(str, enum.Enum):
     L4 = "L4"  # 分析
 
 
+class ReviewStatus(str, enum.Enum):
+    """审核状态"""
+    PENDING = "pending"      # 待审核
+    APPROVED = "approved"    # 已审核
+    REJECTED = "rejected"    # 已拒绝
+
+
 class Question(Base):
     """题目表"""
     __tablename__ = "questions"
@@ -55,6 +62,10 @@ class Question(Base):
     source = Column(Enum(QuestionSource), nullable=False, comment="题目来源")
     source_metadata = Column(Text, nullable=True, comment="来源元数据（JSON格式，如年份、赛事等）")
 
+    # 审核状态
+    review_status = Column(Enum(ReviewStatus), nullable=False, default=ReviewStatus.PENDING, comment="审核状态")
+    source_file = Column(String(255), nullable=True, comment="来源文件名（Word导入时记录）")
+
     # 元数据
     created_at = Column(DateTime(timezone=True), server_default=func.now(), comment="创建时间")
     updated_at = Column(DateTime(timezone=True), onupdate=func.now(), comment="更新时间")
@@ -72,6 +83,8 @@ class Question(Base):
             "cognitive_level": self.cognitive_level.value if self.cognitive_level else None,
             "source": self.source.value,
             "source_metadata": deserialize_json(self.source_metadata),
+            "review_status": self.review_status.value,
+            "source_file": self.source_file,
             "created_at": self.created_at.isoformat() if self.created_at else None,
             "updated_at": self.updated_at.isoformat() if self.updated_at else None,
         }

@@ -58,7 +58,7 @@ class APITester:
         response = requests.get(f"{self.base_url}/api/v1/nodes")
         return {"status": response.status_code, "data": response.json()}
 
-    def test_search_nodes(self) -> keyword = "蛋白质" -> Dict[str, Any]:
+    def test_search_nodes(self, keyword: str = "蛋白质") -> Dict[str, Any]:
         """测试节点搜索"""
         response = requests.get(
             f"{self.base_url}/api/v1/nodes/search",

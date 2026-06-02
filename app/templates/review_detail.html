@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>题目详情 - 生物竞赛AI教辅系统</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .node-checkbox {
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .selected-nodes {
+            background-color: #d1e7dd;
+            padding: 10px;
+            border-radius: 5px;
+            min-height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="/">生物竞赛AI教辅系统</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="/admin/import">Word导入</a>
+                <a class="nav-link" href="/api/v1/review/list-page">人工审核</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow">
+                    <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                        <h4 class="mb-0">题目详情</h4>
+                        <span class="badge bg-secondary">#{{ question.id }}</span>
+                    </div>
+                    <div class="card-body">
+                        <form id="questionForm">
+                            <!-- 题干 -->
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">题干</label>
+                                <textarea class="form-control" id="content" rows="3">{{ question.content }}</textarea>
+                            </div>
+
+                            <!-- 选项 -->
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">选项</label>
+                                <div id="optionsContainer">
+                                    {% if question.options %}
+                                        {% for key, value in question.options.items() %}
+                                        <div class="input-group mb-2">
+                                            <span class="input-group-text">{{ key }}</span>
+                                            <input type="text" class="form-control option-input" data-key="{{ key }}" value="{{ value }}">
+                                        </div>
+                                        {% endfor %}
+                                    {% endif %}
+                                </div>
+                                <button type="button" class="btn btn-sm btn-outline-secondary" onclick="addOption()">+ 添加选项</button>
+                            </div>
+
+                            <!-- 答案 -->
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">正确答案</label>
+                                <input type="text" class="form-control" id="answer" value="{{ question.answer }}">
+                            </div>
+
+                            <!-- 解析 -->
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">解析</label>
+                                <textarea class="form-control" id="explanation" rows="3">{{ question.explanation or '' }}</textarea>
+                            </div>
+
+                            <!-- 知识点标签 -->
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">知识点标签</label>
+                                <div class="selected-nodes mb-2" id="selectedNodes">
+                                    {% if question.nodes %}
+                                        {% for node in question.nodes %}
+                                        <span class="badge bg-primary me-1">
+                                            {{ node.name }}
+                                            <input type="checkbox" class="node-checkbox" value="{{ node.node_id }}" checked style="display: none;">
+                                        </span>
+                                        {% endfor %}
+                                    {% endif %}
+                                </div>
+                                <button type="button" class="btn btn-sm btn-outline-primary" onclick="toggleNodeSelector()">
+                                    <i class="bi bi-tags"></i> 选择知识点
+                                </button>
+                                <button type="button" class="btn btn-sm btn-outline-info" onclick="reclassify()">
+                                    <i class="bi bi-magic"></i> AI 重新分类
+                                </button>
+
+                                <!-- 知识点选择器（默认隐藏） -->
+                                <div id="nodeSelector" style="display: none; margin-top: 10px; max-height: 300px; overflow-y: auto;">
+                                    {% if question.all_nodes %}
+                                        {% for node in question.all_nodes %}
+                                        <div class="form-check">
+                                            <input class="form-check-input node-checkbox-select" type="checkbox"
+                                                value="{{ node.id }}"
+                                                id="node-{{ node.id }}"
+                                                {% for qn in question.nodes if qn.node_id == node.id %}checked{% endfor %}>
+                                            <label class="form-check-label" for="node-{{ node.id }}">
+                                                {{ node.name }} <small class="text-muted">({{ node.domain }})</small>
+                                            </label>
+                                        </div>
+                                        {% endif %}
+                                    {% endif %}
+                                </div>
+                            </div>
+
+                            <!-- 元信息 -->
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">元信息</label>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <label class="form-label text-muted small">难度</label>
+                                        <select class="form-select" id="difficulty">
+                                            <option value="easy" {% if question.difficulty == 'easy' %}selected{% endif %}>简单</option>
+                                            <option value="medium" {% if question.difficulty == 'medium' %}selected{% endif %}>中等</option>
+                                            <option value="hard" {% if question.difficulty == 'hard' %}selected{% endif %}>困难</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label text-muted small">来源文件</label>
+                                        <input type="text" class="form-control" value="{{ question.source_file or '' }}" readonly>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label text-muted small">创建时间</label>
+                                        <input type="text" class="form-control" value="{{ question.created_at[:19] if question.created_at else '' }}" readonly>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 操作按钮 -->
+                            <hr>
+                            <div class="d-flex gap-2">
+                                <button type="button" class="btn btn-primary" onclick="saveAndApprove()">
+                                    <i class="bi bi-check-lg"></i> 保存并通过
+                                </button>
+                                <button type="button" class="btn btn-outline-primary" onclick="saveOnly()">
+                                    <i class="bi bi-save"></i> 仅保存
+                                </button>
+                                <button type="button" class="btn btn-success" onclick="approveOnly()">
+                                    <i class="bi bi-check-circle"></i> 仅通过
+                                </button>
+                                <button type="button" class="btn btn-danger" onclick="rejectOnly()">
+                                    <i class="bi bi-x-circle"></i> 拒绝
+                                </button>
+                                <a href="/api/v1/review/list-page" class="btn btn-secondary">
+                                    <i class="bi bi-arrow-left"></i> 返回列表
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const questionId = {{ question.id }};
+
+        // 切换知识点选择器
+        function toggleNodeSelector() {
+            const selector = document.getElementById('nodeSelector');
+            selector.style.display = selector.style.display === 'none' ? 'block' : 'none';
+        }
+
+        // 收集表单数据
+        function collectFormData() {
+            // 收集选项
+            const options = {};
+            document.querySelectorAll('.option-input').forEach(input => {
+                options[input.dataset.key] = input.value;
+            });
+
+            // 收集知识点
+            const selectedNodes = [];
+            document.querySelectorAll('.node-checkbox-select:checked').forEach(checkbox => {
+                selectedNodes.push(checkbox.value);
+            });
+
+            return {
+                content: document.getElementById('content').value,
+                options: options,
+                answer: document.getElementById('answer').value,
+                explanation: document.getElementById('explanation').value,
+                node_ids: selectedNodes
+            };
+        }
+
+        // 保存并通过
+        async function saveAndApprove() {
+            const data = collectFormData();
+            data.auto_approve = true;
+
+            try {
+                const response = await fetch('/api/v1/review/update', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        question_id: questionId,
+                        ...data
+                    })
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    alert('保存并通过！');
+                    window.location.href = '/api/v1/review/list-page';
+                } else {
+                    alert('操作失败：' + result.message);
+                }
+            } catch (error) {
+                alert('操作失败：' + error.message);
+            }
+        }
+
+        // 仅保存
+        async function saveOnly() {
+            const data = collectFormData();
+            data.auto_approve = false;
+
+            try {
+                const response = await fetch('/api/v1/review/update', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        question_id: questionId,
+                        ...data
+                    })
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    alert('保存成功！');
+                } else {
+                    alert('操作失败：' + result.message);
+                }
+            } catch (error) {
+                alert('操作失败：' + error.message);
+            }
+        }
+
+        // 仅通过
+        async function approveOnly() {
+            if (!confirm('确认通过此题目？')) return;
+
+            try {
+                const response = await fetch('/api/v1/review/approve', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question_id: questionId })
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    alert('审核通过！');
+                    window.location.href = '/api/v1/review/list-page';
+                } else {
+                    alert('操作失败：' + result.message);
+                }
+            } catch (error) {
+                alert('操作失败：' + error.message);
+            }
+        }
+
+        // 拒绝
+        async function rejectOnly() {
+            if (!confirm('确认拒绝此题目？')) return;
+
+            try {
+                const response = await fetch('/api/v1/review/reject', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question_id: questionId })
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    alert('审核拒绝！');
+                    window.location.href = '/api/v1/review/list-page';
+                } else {
+                    alert('操作失败：' + result.message);
+                }
+            } catch (error) {
+                alert('操作失败：' + error.message);
+            }
+        }
+
+        // AI 重新分类
+        async function reclassify() {
+            if (!confirm('确认调用 AI 重新分类？')) return;
+
+            try {
+                const response = await fetch(`/api/v1/review/reclassify/${questionId}`, {
+                    method: 'POST'
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    // 清空现有选择
+                    document.querySelectorAll('.node-checkbox-select').forEach(cb => cb.checked = false);
+
+                    // 选中 AI 返回的节点
+                    result.result.node_ids.forEach(nodeId => {
+                        const checkbox = document.querySelector(`.node-checkbox-select[value="${nodeId}"]`);
+                        if (checkbox) checkbox.checked = true;
+                    });
+
+                    alert('AI 分类完成！');
+                } else {
+                    alert('分类失败：' + result.message);
+                }
+            } catch (error) {
+                alert('分类失败：' + error.message);
+            }
+        }
+    </script>
+</body>
+</html>

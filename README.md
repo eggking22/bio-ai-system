@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 # bio-ai-system
 web of bio-ai-system
-=======
 # 生物竞赛AI教辅系统
 
 基于知识图谱和LLM的生物竞赛智能组卷系统
@@ -91,6 +89,8 @@ python import_sample_questions.py
 # 开发模式
 cd ..
 python -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+or
+python -m uvicorn app.main:app --reload
 
 # 或直接运行
 python app/main.py
@@ -99,6 +99,47 @@ python app/main.py
 服务启动后访问：
 - API文档：http://localhost:8000/docs
 - 根路径：http://localhost:8000/
+🌐 Web 界面
+管理后台
+Word 导入页面: http://localhost:8000/admin/import
+上传 Word 文件批量导入题目
+人工审核列表: http://localhost:8000/admin/review
+查看、搜索、审核待审核题目
+📚 API 文档
+Swagger UI: http://localhost:8000/docs
+交互式 API 文档，可以直接测试接口
+ReDoc: http://localhost:8000/redoc
+备用 API 文档格式
+🔧 根路径
+系统信息: http://localhost:8000/
+返回项目信息和端点列表
+📊 核心接口
+Word 导入
+POST http://localhost:8000/api/v1/import/word
+审核管理
+GET  http://localhost:8000/api/v1/review/list          # 获取待审核列表
+GET  http://localhost:8000/api/v1/review/{id}         # 获取题目详情
+POST http://localhost:8000/api/v1/review/approve      # 审核通过
+POST http://localhost:8000/api/v1/review/reject       # 审核拒绝
+POST http://localhost:8000/api/v1/review/update       # 更新题目
+POST http://localhost:8000/api/v1/review/reclassify/{id}  # AI 重新分类
+原有功能（未改动）
+GET  http://localhost:8000/api/v1/questions           # 题目生成
+GET  http://localhost:8000/api/v1/import              # 题目录入
+GET  http://localhost:8000/api/v1/nodes               # 知识节点
+GET  http://localhost:8000/api/v1/exams               # 组卷管理
+🚀 推荐测试流程
+访问 API 文档
+测试 Word 导入
+访问 http://localhost:8000/admin/import
+上传一个测试用的 .docx 文件
+测试人工审核
+访问 http://localhost:8000/admin/review
+查看待审核题目
+审核通过或拒绝
+测试组卷
+在 Swagger UI 中测试 /api/v1/exams/generate
+确认只有审核通过的题目被纳入
 
 ### 5. 测试API
 
@@ -332,4 +373,3 @@ docker run -d \
 ## 许可证
 
 MIT License
->>>>>>> 712ca24 (initial commit: bio-ai system)

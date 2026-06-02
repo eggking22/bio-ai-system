@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session
 from sqlalchemy import and_, or_, func
 from loguru import logger
 
-from app.models.question import Question, QualityLevel, DifficultyLevel
+from app.models.question import Question, QualityLevel, DifficultyLevel, ReviewStatus
 from app.models.node import QuestionNode
 from app.models.exam import Exam, ExamQuestion
 import random
@@ -165,7 +165,8 @@ class ExamGenerator:
         ).subquery()
 
         query = self.db.query(Question).filter(
-            Question.id.in_(subquery)
+            Question.id.in_(subquery),
+            Question.review_status == ReviewStatus.APPROVED  # 只获取已审核通过的题目
         )
 
         # 根据难度筛选

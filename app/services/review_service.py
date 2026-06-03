@@ -6,9 +6,12 @@ from loguru import logger
 
 from app.models.question import Question, ReviewStatus
 from app.models.node import Node, QuestionNode
+from app.models.review_log import ReviewLog
+from app.models.partition import QuestionBankPartition
 from app.db.database import SessionLocal
 from app.services.classifier_service import get_classifier
-from app.utils.json_utils import serialize_json, deserialize_json
+from app.utils.json_utils import serialize_json, deserialize_json, normalize_options
+from app.utils import enum_or_str
 
 
 class ReviewService:
@@ -35,7 +38,7 @@ class ReviewService:
             (题目列表, 总数)
         """
         query = self.db.query(Question).filter(
-            Question.review_status == ReviewStatus.PENDING
+            Question.review_status == 'pending'
         )
 
         # 搜索
@@ -77,7 +80,7 @@ class ReviewService:
                 "answer": q.answer,
                 "explanation": q.explanation,
                 "options": deserialize_json(q.options),
-                "review_status": q.review_status.value,
+                "review_status": enum_or_str(q.review_status),
                 "source_file": q.source_file,
                 "created_at": q.created_at.isoformat() if q.created_at else None,
                 "nodes": nodes
@@ -126,13 +129,13 @@ class ReviewService:
         return {
             "id": question.id,
             "content": question.content,
-            "options": deserialize_json(question.options),
+            "options": normalize_options(question.options),
             "answer": question.answer,
             "explanation": question.explanation,
-            "quality_level": question.quality_level.value,
-            "difficulty": question.difficulty.value,
-            "cognitive_level": question.cognitive_level.value if question.cognitive_level else None,
-            "review_status": question.review_status.value,
+            "quality_level": enum_or_str(question.quality_level),
+            "difficulty": enum_or_str(question.difficulty),
+            "cognitive_level": enum_or_str(question.cognitive_level) if question.cognitive_level else None,
+            "review_status": enum_or_str(question.review_status),
             "source_file": question.source_file,
             "created_at": question.created_at.isoformat() if question.created_at else None,
             "nodes": nodes,
@@ -150,12 +153,21 @@ class ReviewService:
             ]
         }
 
-    def approve_question(self, question_id: int) -> bool:
+    def approve_question(
+        self,
+        question_id: int,
+        partition_id: Optional[int] = None,
+        reason: Optional[str] = None,
+        reviewer_name: Optional[str] = None
+    ) -> bool:
         """
         审核通过
 
         Args:
             question_id: 题目ID
+            partition_id: 归档分区ID
+            reason: 审核原因
+            reviewer_name: 审核人名称
 
         Returns:
             是否成功
@@ -166,18 +178,55 @@ class ReviewService:
             logger.error(f"题目不存在: {question_id}")
             return False
 
-        question.review_status = ReviewStatus.APPROVED
+        # 记录旧状态
+        old_status = enum_or_str(question.review_status)
+        old_partition = question.partition_id
+
+        # 更新状态
+        question.review_status = "approved"
+
+        # 设置分区
+        if partition_id is not None:
+            partition = self.db.query(QuestionBankPartition).filter(
+                QuestionBankPartition.id == partition_id
+            ).first()
+
+            if not partition:
+                logger.error(f"分区不存在: {partition_id}")
+                return False
+
+            question.partition_id = partition_id
+
+        # 记录审核日志
+        log = ReviewLog(
+            question_id=question_id,
+            reviewer_name=reviewer_name,
+            action="approve",
+            old_data=serialize_json({"review_status": old_status, "partition_id": old_partition}),
+            new_data=serialize_json({"review_status": "approved", "partition_id": partition_id}),
+            reason=reason,
+            partition_id=partition_id
+        )
+        self.db.add(log)
+
         self.db.commit()
 
-        logger.info(f"题目审核通过: id={question_id}")
+        logger.info(f"题目审核通过: id={question_id}, partition_id={partition_id}")
         return True
 
-    def reject_question(self, question_id: int) -> bool:
+    def reject_question(
+        self,
+        question_id: int,
+        reason: Optional[str] = None,
+        reviewer_name: Optional[str] = None
+    ) -> bool:
         """
         审核拒绝
 
         Args:
             question_id: 题目ID
+            reason: 拒绝原因
+            reviewer_name: 审核人名称
 
         Returns:
             是否成功
@@ -188,10 +237,26 @@ class ReviewService:
             logger.error(f"题目不存在: {question_id}")
             return False
 
-        question.review_status = ReviewStatus.REJECTED
+        # 记录旧状态
+        old_status = enum_or_str(question.review_status)
+
+        # 更新状态
+        question.review_status = "rejected"
+
+        # 记录审核日志
+        log = ReviewLog(
+            question_id=question_id,
+            reviewer_name=reviewer_name,
+            action="reject",
+            old_data=serialize_json({"review_status": old_status}),
+            new_data=serialize_json({"review_status": "rejected"}),
+            reason=reason
+        )
+        self.db.add(log)
+
         self.db.commit()
 
-        logger.info(f"题目审核拒绝: id={question_id}")
+        logger.info(f"题目审核拒绝: id={question_id}, reason={reason}")
         return True
 
     def update_question(
@@ -202,7 +267,9 @@ class ReviewService:
         answer: Optional[str] = None,
         explanation: Optional[str] = None,
         node_ids: Optional[List[str]] = None,
-        auto_approve: bool = False
+        auto_approve: bool = False,
+        reason: Optional[str] = None,
+        reviewer_name: Optional[str] = None
     ) -> bool:
         """
         更新题目
@@ -215,6 +282,8 @@ class ReviewService:
             explanation: 解析
             node_ids: 节点ID列表
             auto_approve: 是否自动审核通过
+            reason: 修改原因
+            reviewer_name: 审核人名称
 
         Returns:
             是否成功
@@ -225,16 +294,20 @@ class ReviewService:
             logger.error(f"题目不存在: {question_id}")
             return False
 
+        # 记录修改前的数据
+        old_data = {
+            "content": question.content,
+            "answer": question.answer,
+            "explanation": question.explanation
+        }
+
         # 更新字段
         if content is not None:
             question.content = content
-
         if options is not None:
             question.options = serialize_json(options)
-
         if answer is not None:
             question.answer = answer
-
         if explanation is not None:
             question.explanation = explanation
 
@@ -254,9 +327,39 @@ class ReviewService:
                 )
                 self.db.add(qn)
 
+        # 记录修改后的数据
+        new_data = {
+            "content": question.content,
+            "answer": question.answer,
+            "explanation": question.explanation
+        }
+
+        # 记录审核日志
+        log = ReviewLog(
+            question_id=question_id,
+            reviewer_name=reviewer_name,
+            action="modify",
+            old_data=serialize_json(old_data),
+            new_data=serialize_json(new_data),
+            reason=reason
+        )
+        self.db.add(log)
+
         # 自动审核通过
         if auto_approve:
-            question.review_status = ReviewStatus.APPROVED
+            old_status = enum_or_str(question.review_status)
+            question.review_status = "approved"
+
+            # 记录审核通过日志
+            approve_log = ReviewLog(
+                question_id=question_id,
+                reviewer_name=reviewer_name,
+                action="approve",
+                old_data=serialize_json({"review_status": old_status}),
+                new_data=serialize_json({"review_status": "approved"}),
+                reason=reason or "自动审核通过"
+            )
+            self.db.add(approve_log)
 
         self.db.commit()
         logger.info(f"题目更新成功: id={question_id}, auto_approve={auto_approve}")
@@ -284,6 +387,35 @@ class ReviewService:
         result = classifier.classify(question.content)
 
         logger.info(f"题目重新分类: id={question_id}, result={result}")
+
+        return result
+
+    def get_review_history(self, question_id: int) -> List[Dict]:
+        """
+        获取审核历史
+
+        Args:
+            question_id: 题目ID
+
+        Returns:
+            审核历史列表
+        """
+        logs = self.db.query(ReviewLog).filter(
+            ReviewLog.question_id == question_id
+        ).order_by(ReviewLog.created_at.asc()).all()
+
+        result = []
+        for log in logs:
+            # 获取分区名称（如果有）
+            partition_name = None
+            if log.partition_id:
+                partition = self.db.query(QuestionBankPartition).filter(
+                    QuestionBankPartition.id == log.partition_id
+                ).first()
+                if partition:
+                    partition_name = partition.name
+
+            result.append(log.to_dict(partition_name=partition_name))
 
         return result
 

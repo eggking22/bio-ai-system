@@ -96,11 +96,11 @@ async def import_word(
 
                 # 映射难度
                 difficulty_map = {
-                    "easy": DifficultyLevel.EASY,
-                    "medium": DifficultyLevel.MEDIUM,
-                    "hard": DifficultyLevel.HARD
+                    "easy": "easy",
+                    "medium": "medium",
+                    "hard": "hard"
                 }
-                difficulty = difficulty_map.get(classification.get("difficulty", "medium"), DifficultyLevel.MEDIUM)
+                difficulty = difficulty_map.get(classification.get("difficulty", "medium"), "medium")
 
                 # 格式化选项
                 options_text = word_parser.format_options(wq.options)
@@ -111,17 +111,17 @@ async def import_word(
                     options=options_text,
                     answer=wq.answer or "",  # 如果没有答案则为空
                     explanation=wq.explanation or None,  # 如果没有解析则为None
-                    quality_level=QualityLevel.LOW,  # Word导入默认为低质量
+                    quality_level="low",  # Word导入默认为低质量
                     difficulty=difficulty,
                     cognitive_level=None,  # 暂不使用
-                    source=QuestionSource.AI_GENERATED,  # 标记为 AI 生成（Word导入）
+                    source="ai_generated",  # 标记为 AI 生成（Word导入）
                     source_metadata=serialize_json({
                         "source": "word_import",
                         "filename": file.filename,
                         "question_number": wq.number,
                         "ai_classification": classification
                     }),
-                    review_status=ReviewStatus.PENDING,  # 默认待审核
+                    review_status="pending",  # 默认待审核
                     source_file=file.filename
                 )
 

@@ -20,6 +20,7 @@ templates = Jinja2Templates(directory="app/templates")
 class ApproveRequest(BaseModel):
     """审核通过请求"""
     question_id: int
+    partition_id: Optional[int] = None
     reason: Optional[str] = None
 
 
@@ -38,6 +39,7 @@ class UpdateRequest(BaseModel):
     explanation: Optional[str] = None
     node_ids: Optional[List[str]] = None
     auto_approve: bool = False
+    reason: Optional[str] = None
 
 
 # ==================== 前端页面 ====================
@@ -142,7 +144,11 @@ async def approve_question(req: ApproveRequest, db: Session = Depends(get_db)):
     审核通过
     """
     service = get_review_service(db)
-    success = service.approve_question(req.question_id)
+    success = service.approve_question(
+        question_id=req.question_id,
+        partition_id=req.partition_id,
+        reason=req.reason
+    )
 
     if not success:
         raise HTTPException(status_code=404, detail="题目不存在")
@@ -159,7 +165,10 @@ async def reject_question(req: RejectRequest, db: Session = Depends(get_db)):
     审核拒绝
     """
     service = get_review_service(db)
-    success = service.reject_question(req.question_id)
+    success = service.reject_question(
+        question_id=req.question_id,
+        reason=req.reason
+    )
 
     if not success:
         raise HTTPException(status_code=404, detail="题目不存在")
@@ -183,7 +192,8 @@ async def update_question(req: UpdateRequest, db: Session = Depends(get_db)):
         answer=req.answer,
         explanation=req.explanation,
         node_ids=req.node_ids,
-        auto_approve=req.auto_approve
+        auto_approve=req.auto_approve,
+        reason=req.reason
     )
 
     if not success:
@@ -210,4 +220,21 @@ async def reclassify_question(question_id: int, db: Session = Depends(get_db)):
     return {
         "success": True,
         "result": result
+    }
+
+
+@router.get("/{question_id}/history")
+async def get_review_history(
+    question_id: int,
+    db: Session = Depends(get_db)
+):
+    """
+    获取审核历史
+    """
+    service = get_review_service(db)
+    history = service.get_review_history(question_id)
+
+    return {
+        "question_id": question_id,
+        "history": history
     }

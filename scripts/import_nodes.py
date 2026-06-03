@@ -7,9 +7,6 @@ from pathlib import Path
 project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root))
 
-from sqlalchemy.orm import Session
-from app.db.database import SessionLocal, init_db
-from app.models.node import Node
 from loguru import logger
 
 
@@ -20,6 +17,11 @@ def import_nodes(json_file: str):
     Args:
         json_file: JSON文件路径（如 ../biochem-graph/knowledge-base/verified/biochem-chapters.json）
     """
+    # 按需导入，避免在模块加载时就加载所有模型
+    from app.db.database import SessionLocal, init_db
+    from app.models.node import Node
+    from sqlalchemy.orm import Session
+
     # 初始化数据库
     init_db()
     logger.info("数据库初始化完成")
@@ -91,7 +93,7 @@ def import_nodes(json_file: str):
 
 if __name__ == "__main__":
     # 默认文件路径
-    json_file = r"D:\openclaw\workspace\biochem-graph\knowledge-base\verified\biochem-chapters.json"
+    json_file = r"D:\openclaw\workspace\biochem-graph\knowledge-base\verified\all_nodes.json"
     # 如果提供了命令行参数，使用参数中的文件路径
     if len(sys.argv) > 1:
         json_file = sys.argv[1]

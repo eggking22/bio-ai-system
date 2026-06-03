@@ -4,8 +4,7 @@ from sqlalchemy.orm import Session
 from sqlalchemy import and_, or_, func
 from loguru import logger
 
-from app.models.question import Question, QualityLevel, DifficultyLevel, ReviewStatus
-from app.models.node import QuestionNode
+from app.models.question import Question
 from app.models.exam import Exam, ExamQuestion
 import random
 
@@ -23,7 +22,8 @@ class ExamGenerator:
         node_question_counts: Dict[str, int],
         difficulty: str,
         real_exam_ratio: float,
-        total_questions: Optional[int] = None
+        total_questions: Optional[int] = None,
+        partition_id: Optional[int] = None
     ) -> Tuple[Exam, List[Question]]:
         """
         生成试卷
@@ -35,6 +35,7 @@ class ExamGenerator:
             difficulty: 整体难度 (easy/medium/hard)
             real_exam_ratio: 真题覆盖率 (0.0-1.0)
             total_questions: 总题目数（可选，如果不指定则按node_question_counts计算）
+            partition_id: 题库分区ID（可选）
 
         Returns:
             (Exam对象, 题目列表)
@@ -43,21 +44,22 @@ class ExamGenerator:
         if total_questions is None:
             total_questions = sum(node_question_counts.values())
 
-        logger.info(f"开始组卷: {name}, 总题数={total_questions}, 真题覆盖率={real_exam_ratio}")
+        logger.info(f"开始组卷: {name}, 总题数={total_questions}, 真题覆盖率={real_exam_ratio}, 分区={partition_id}")
 
         # 获取符合条件的题目
         all_questions = self._fetch_questions(
             node_ids=node_ids,
-            difficulty=difficulty
+            difficulty=difficulty,
+            partition_id=partition_id
         )
 
         logger.info(f"找到 {len(all_questions)} 道候选题目")
 
         # 按质量分组
-        real_exam_questions = [q for q in all_questions if q.quality_level == QualityLevel.REAL_EXAM]
-        high_quality_questions = [q for q in all_questions if q.quality_level == QualityLevel.HIGH]
-        medium_quality_questions = [q for q in all_questions if q.quality_level == QualityLevel.MEDIUM]
-        low_quality_questions = [q for q in all_questions if q.quality_level == QualityLevel.LOW]
+        real_exam_questions = [q for q in all_questions if q.quality_level == "real_exam"]
+        high_quality_questions = [q for q in all_questions if q.quality_level == "high"]
+        medium_quality_questions = [q for q in all_questions if q.quality_level == "medium"]
+        low_quality_questions = [q for q in all_questions if q.quality_level == "low"]
 
         # 计算各质量等级需要的题目数
         real_exam_target = int(total_questions * real_exam_ratio)
@@ -121,7 +123,7 @@ class ExamGenerator:
                 "target_total": total_questions
             },
             total_questions=len(selected_questions),
-            real_exam_count=sum(1 for q in selected_questions if q.quality_level == QualityLevel.REAL_EXAM),
+            real_exam_count=sum(1 for q in selected_questions if q.quality_level == "real_exam"),
             avg_difficulty=self._calculate_avg_difficulty(selected_questions)
         )
 
@@ -147,7 +149,8 @@ class ExamGenerator:
     def _fetch_questions(
         self,
         node_ids: List[str],
-        difficulty: str
+        difficulty: str,
+        partition_id: Optional[int] = None
     ) -> List[Question]:
         """
         获取符合条件的题目
@@ -155,6 +158,7 @@ class ExamGenerator:
         Args:
             node_ids: 节点ID列表
             difficulty: 难度
+            partition_id: 分区ID（可选）
 
         Returns:
             题目列表
@@ -166,16 +170,20 @@ class ExamGenerator:
 
         query = self.db.query(Question).filter(
             Question.id.in_(subquery),
-            Question.review_status == ReviewStatus.APPROVED  # 只获取已审核通过的题目
+            Question.review_status == "approved"  # 只获取已审核通过的题目
         )
+
+        # 根据分区筛选
+        if partition_id is not None:
+            query = query.filter(Question.partition_id == partition_id)
 
         # 根据难度筛选
         if difficulty == "easy":
-            query = query.filter(Question.difficulty.in_([DifficultyLevel.EASY, DifficultyLevel.MEDIUM]))
+            query = query.filter(Question.difficulty.in_(["easy", "medium"]))
         elif difficulty == "medium":
-            query = query.filter(Question.difficulty.in_([DifficultyLevel.EASY, DifficultyLevel.MEDIUM, DifficultyLevel.HARD]))
+            query = query.filter(Question.difficulty.in_(["easy", "medium", "hard"]))
         elif difficulty == "hard":
-            query = query.filter(Question.difficulty.in_([DifficultyLevel.MEDIUM, DifficultyLevel.HARD]))
+            query = query.filter(Question.difficulty.in_(["medium", "hard"]))
 
         return query.all()
 
@@ -251,9 +259,9 @@ class ExamGenerator:
             return 0.0
 
         difficulty_scores = {
-            DifficultyLevel.EASY: 1.0,
-            DifficultyLevel.MEDIUM: 2.0,
-            DifficultyLevel.HARD: 3.0
+            "easy": 1.0,
+            "medium": 2.0,
+            "hard": 3.0
         }
 
         total_score = sum(difficulty_scores.get(q.difficulty, 2.0) for q in questions)

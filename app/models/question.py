@@ -1,5 +1,5 @@
 """题目数据库模型"""
-from sqlalchemy import Column, Integer, String, Text, Float, DateTime, Enum
+from sqlalchemy import Column, Integer, String, Text, Float, DateTime, Enum, ForeignKey
 from sqlalchemy.sql import func
 from app.db.database import Base
 from app.utils.json_utils import deserialize_json
@@ -53,18 +53,19 @@ class Question(Base):
     answer = Column(Text, nullable=False, comment="正确答案")
     explanation = Column(Text, nullable=True, comment="解析")
 
-    # 质量和难度
-    quality_level = Column(Enum(QualityLevel), nullable=False, default=QualityLevel.LOW, comment="质量等级")
-    difficulty = Column(Enum(DifficultyLevel), nullable=False, comment="难度等级")
-    cognitive_level = Column(Enum(CognitiveLevel), nullable=True, comment="认知层级")
+    # 质量和难度（改为 String 类型）
+    quality_level = Column(String(20), nullable=False, default="low", comment="质量等级")
+    difficulty = Column(String(20), nullable=False, default="medium", comment="难度等级")
+    cognitive_level = Column(String(10), nullable=True, comment="认知层级")
 
-    # 来源信息
-    source = Column(Enum(QuestionSource), nullable=False, comment="题目来源")
+    # 来源信息（改为 String 类型）
+    source = Column(String(20), nullable=False, default="ai_generated", comment="题目来源")
     source_metadata = Column(Text, nullable=True, comment="来源元数据（JSON格式，如年份、赛事等）")
 
-    # 审核状态
-    review_status = Column(Enum(ReviewStatus), nullable=False, default=ReviewStatus.PENDING, comment="审核状态")
+    # 审核状态（改为 String 类型）
+    review_status = Column(String(20), nullable=False, default="pending", comment="审核状态")
     source_file = Column(String(255), nullable=True, comment="来源文件名（Word导入时记录）")
+    partition_id = Column(Integer, ForeignKey("question_bank_partitions.id", ondelete="SET NULL"), nullable=True, comment="题库分区ID")
 
     # 元数据
     created_at = Column(DateTime(timezone=True), server_default=func.now(), comment="创建时间")
@@ -78,13 +79,14 @@ class Question(Base):
             "options": self.options,
             "answer": self.answer,
             "explanation": self.explanation,
-            "quality_level": self.quality_level.value,
-            "difficulty": self.difficulty.value,
-            "cognitive_level": self.cognitive_level.value if self.cognitive_level else None,
-            "source": self.source.value,
+            "quality_level": self.quality_level,
+            "difficulty": self.difficulty,
+            "cognitive_level": self.cognitive_level,
+            "source": self.source,
             "source_metadata": deserialize_json(self.source_metadata),
-            "review_status": self.review_status.value,
+            "review_status": self.review_status,
             "source_file": self.source_file,
+            "partition_id": self.partition_id,
             "created_at": self.created_at.isoformat() if self.created_at else None,
             "updated_at": self.updated_at.isoformat() if self.updated_at else None,
         }

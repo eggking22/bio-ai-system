@@ -8,6 +8,7 @@ from app.db.database import get_db
 from app.models.question import Question
 from app.models.exam import Exam
 from app.services.exam_service import get_exam_generator
+from app.utils import enum_or_str
 from loguru import logger
 
 router = APIRouter(prefix="/api/v1/exams", tags=["组卷"])
@@ -113,8 +114,8 @@ async def generate_exam(req: GenerateExamRequest, db: Session = Depends(get_db))
                     options=q.options,
                     answer=q.answer,
                     explanation=q.explanation,
-                    quality_level=q.quality_level.value,
-                    difficulty=q.difficulty.value,
+                    quality_level=enum_or_str(q.quality_level),
+                    difficulty=enum_or_str(q.difficulty),
                     nodes=question_to_nodes.get(q.id, [])
                 )
                 for q in questions
@@ -183,8 +184,8 @@ async def list_exams(
                         options=q.options,
                         answer=q.answer,
                         explanation=q.explanation,
-                        quality_level=q.quality_level.value,
-                        difficulty=q.difficulty.value,
+                        quality_level=enum_or_str(q.quality_level),
+                        difficulty=enum_or_str(q.difficulty),
                         nodes=question_to_nodes.get(q.id, [])
                     )
                     for q in questions
@@ -243,8 +244,8 @@ async def get_exam(exam_id: int, db: Session = Depends(get_db)):
                 options=q.options,
                 answer=q.answer,
                 explanation=q.explanation,
-                quality_level=q.quality_level.value,
-                difficulty=q.difficulty.value,
+                quality_level=enum_or_str(q.quality_level),
+                difficulty=enum_or_str(q.difficulty),
                 nodes=question_to_nodes.get(q.id, [])
             )
             for q in questions

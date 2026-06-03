@@ -10,6 +10,7 @@ from app.models.question import Question, QualityLevel, QuestionSource, Difficul
 from app.models.node import QuestionNode
 from app.services.classifier_service import get_classifier
 from app.utils.json_utils import serialize_json, deserialize_json
+from app.utils import enum_or_str
 from loguru import logger
 
 router = APIRouter(prefix="/api/v1/import", tags=["题目录入"])
@@ -71,11 +72,11 @@ async def import_question(
 
             # 填充缺失字段
             if not req.quality_level:
-                req.quality_level = QualityLevel.LOW  # 默认为低质量
+                req.quality_level = "low"  # 默认为低质量
 
             if not req.difficulty:
                 difficulty_map = {"easy": "easy", "medium": "medium", "hard": "hard"}
-                req.difficulty = DifficultyLevel(result.get("difficulty", "medium"))
+                req.difficulty = result.get("difficulty", "medium")
 
             if not req.node_ids:
                 req.node_ids = result.get("node_ids", [])
@@ -91,11 +92,11 @@ async def import_question(
             options=req.options,
             answer=req.answer,
             explanation=req.explanation,
-            quality_level=req.quality_level or QualityLevel.LOW,
-            difficulty=req.difficulty or DifficultyLevel.MEDIUM,
-            source=req.source or QuestionSource.MANUAL,
+            quality_level=req.quality_level or "low",
+            difficulty=req.difficulty or "medium",
+            source=req.source or "manual",
             source_metadata=serialize_json(req.source_metadata),
-            review_status=ReviewStatus.APPROVED  # 手动录入默认已审核
+            review_status="approved"  # 手动录入默认已审核
         )
 
         db.add(question)
@@ -121,21 +122,16 @@ async def import_question(
 
         logger.info(f"题目导入成功: id={question.id}, 节点数={len(req.node_ids or [])}")
 
-        # 获取 cognitive_level（可能为None）
-        cognitive_level = None
-        if question.cognitive_level:
-            cognitive_level = question.cognitive_level.value
-
         return QuestionResponse(
             id=question.id,
             content=question.content,
             options=question.options,
             answer=question.answer,
             explanation=question.explanation,
-            quality_level=question.quality_level.value,
-            difficulty=question.difficulty.value,
-            cognitive_level=cognitive_level,
-            source=question.source.value,
+            quality_level=enum_or_str(question.quality_level),
+            difficulty=enum_or_str(question.difficulty),
+            cognitive_level=enum_or_str(question.cognitive_level) if question.cognitive_level else None,
+            source=enum_or_str(question.source),
             source_metadata=deserialize_json(question.source_metadata),
             created_at=question.created_at.isoformat(),
             nodes=nodes_data

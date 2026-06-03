@@ -38,6 +38,8 @@ def init_db():
     from app.models.question import Question
     from app.models.node import Node, QuestionNode
     from app.models.exam import Exam, ExamQuestion
+    from app.models.partition import QuestionBankPartition
+    from app.models.review_log import ReviewLog
 
     Base.metadata.create_all(bind=engine)
     print("✓ 数据库初始化完成")

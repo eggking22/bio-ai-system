@@ -16,6 +16,7 @@ from app.routers.exams import router as exams_router
 from app.routers.word_import import router as word_import_router
 from app.routers.review import router as review_router
 from app.routers.admin import router as admin_router
+from app.routers.partition import router as partition_router
 from app.db.database import init_db
 
 logger.remove()
@@ -38,6 +39,7 @@ app.include_router(exams_router)
 app.include_router(word_import_router)
 app.include_router(review_router)
 app.include_router(admin_router)
+app.include_router(partition_router)
 
 @app.get("/")
 async def root():

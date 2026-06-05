@@ -1,5 +1,5 @@
 """组卷API"""
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from pydantic import BaseModel, Field, validator
 from typing import List, Optional, Dict
@@ -194,6 +194,50 @@ async def list_exams(
         )
 
     return responses
+
+
+@router.get("/from-selected")
+async def get_questions_from_selected(
+    question_ids: List[int] = Query(..., description="题目ID列表"),
+    db: Session = Depends(get_db)
+):
+    """
+    根据已选题目ID获取题目详情
+
+    前端传递格式: question_ids=3&question_ids=15&question_ids=17
+    """
+    from app.models.node import QuestionNode
+
+    questions = db.query(Question).filter(Question.id.in_(question_ids)).all()
+
+    # 获取题目关联的节点
+    node_relations = db.query(QuestionNode).filter(
+        QuestionNode.question_id.in_(question_ids)
+    ).all()
+
+    question_to_nodes = {}
+    for rel in node_relations:
+        if rel.question_id not in question_to_nodes:
+            question_to_nodes[rel.question_id] = []
+        question_to_nodes[rel.question_id].append(rel.node_id)
+
+    return {
+        "success": True,
+        "total": len(questions),
+        "data": [
+            {
+                "id": q.id,
+                "content": q.content,
+                "options": q.options,
+                "answer": q.answer,
+                "explanation": q.explanation,
+                "quality_level": enum_or_str(q.quality_level),
+                "difficulty": enum_or_str(q.difficulty),
+                "nodes": question_to_nodes.get(q.id, [])
+            }
+            for q in questions
+        ]
+    }
 
 
 @router.get("/{exam_id}", response_model=ExamResponse)

@@ -17,6 +17,7 @@ from app.routers.word_import import router as word_import_router
 from app.routers.review import router as review_router
 from app.routers.admin import router as admin_router
 from app.routers.partition import router as partition_router
+from app.routers.graph import router as graph_router
 from app.db.database import init_db
 
 logger.remove()
@@ -26,6 +27,9 @@ logger.add("logs/app.log", rotation="10 MB", level="INFO")
 app = FastAPI(title="生物竞赛AI教辅系统", version="0.2.0")
 
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+
+# 挂载静态文件目录
+app.mount("/static", StaticFiles(directory="app/static"), name="static")
 
 # 注册路由器
 # app.include_router(questions.router)
@@ -40,6 +44,7 @@ app.include_router(word_import_router)
 app.include_router(review_router)
 app.include_router(admin_router)
 app.include_router(partition_router)
+app.include_router(graph_router)
 
 @app.get("/")
 async def root():

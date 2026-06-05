@@ -130,16 +130,17 @@ async def get_node_tree(
 
 @router.get("/search")
 async def search_nodes(
-    keyword: str = Query(..., min_length=1, description="搜索关键词"),
+    q: str = Query(..., min_length=1, description="搜索关键词"),
+    limit: int = Query(20, ge=1, le=100, description="返回数量限制"),
     db: Session = Depends(get_db)
 ):
     """
     搜索节点（按名称或标签）
     """
     nodes = db.query(Node).filter(
-        (Node.name.contains(keyword)) |
-        (Node.tags.contains(keyword))
-    ).all()
+        (Node.name.contains(q)) |
+        (Node.tags.contains(q))
+    ).limit(limit).all()
 
     return [
         NodeResponse(
@@ -156,6 +157,12 @@ async def search_nodes(
         )
         for node in nodes
     ]
+
+
+@router.get("/health")
+async def health():
+    """健康检查"""
+    return {"status": "ok", "service": "nodes"}
 
 
 @router.get("/{node_id}", response_model=NodeResponse)
@@ -178,9 +185,3 @@ async def get_node(node_id: str, db: Session = Depends(get_db)):
         prerequisites=node.prerequisites or [],
         related=node.related or []
     )
-
-
-@router.get("/health")
-async def health():
-    """健康检查"""
-    return {"status": "ok", "service": "nodes"}

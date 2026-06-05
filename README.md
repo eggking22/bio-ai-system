@@ -117,6 +117,7 @@ ReDoc: http://localhost:8000/redoc
 Word 导入
 POST http://localhost:8000/api/v1/import/word
 审核管理
+http://localhost:8000/api/v1/review/list-page   #审核主页面
 GET  http://localhost:8000/api/v1/review/list          # 获取待审核列表
 GET  http://localhost:8000/api/v1/review/{id}         # 获取题目详情
 POST http://localhost:8000/api/v1/review/approve      # 审核通过

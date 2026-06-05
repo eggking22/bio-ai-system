@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>知识图谱调试页面</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .test-section {
+            background: white;  
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .status {
+            padding: 8px 12px;
+            border-radius: 4px;
+            margin: 8px 0;
+            font-weight: bold;
+        }
+
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+        .info { background: #d1ecf1; color: #0c5460; }
+
+        .data-display {
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 4px;
+            max-height: 200px;
+            overflow-y: auto;
+            font-family: monospace;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 8px 16px;
+            margin: 5px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            background: #007bff;
+            color: white;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        #graph-test {
+            width: 100%;
+            height: 400px;
+            background: #f0f0f0;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 18px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧬 生物竞赛AI教辅系统 - 调试页面</h1>
+
+    <div class="test-section">
+        <h2>1. 基础测试</h2>
+        <button onclick="testConnection()">测试API连接</button>
+        <button onclick="testGraphData()">测试图谱数据</button>
+        <button onclick="testStaticFiles()">测试静态文件</button>
+        <div id="connection-status"></div>
+        <div id="static-files-status"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>2. 图谱数据测试</h2>
+        <button onclick="loadAndDisplayGraphData()">加载并显示图谱数据</button>
+        <div id="graph-data-status"></div>
+        <div id="graph-data-display" class="data-display"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>3. 图谱渲染测试</h2>
+        <button onclick="testGraphRendering()">测试图谱渲染</button>
+        <div id="graph-test">
+            <div class="loading">点击上方按钮测试图谱渲染</div>
+        </div>
+        <div id="graph-rendering-status"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>4. 题库数据测试</h2>
+        <button onclick="testQuestionData()">测试题目数据</button>
+        <button onclick="testNodeSearch()">测试节点搜索</button>
+        <button onclick="testGraphPerformance()">测试图谱性能</button>
+        <div id="question-data-status"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>5. 图谱数据诊断</h2>
+        <button onclick="diagnoseGraph()">诊断图谱数据</button>
+        <div id="diagnose-result" class="data-display"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>5. 浏览器控制台</h2>
+        <p>请按F12打开浏览器控制台，查看详细的错误信息和调试日志。</p>
+    </div>
+
+    <script>
+        // 获取当前URL的端口
+        const currentPort = window.location.port || '8000';
+        const baseUrl = `http://localhost:${currentPort}`;
+
+        function showStatus(elementId, message, type = 'info') {
+            const element = document.getElementById(elementId);
+            element.innerHTML = `<div class="status ${type}">${message}</div>`;
+        }
+
+        function showData(elementId, data) {
+            const element = document.getElementById(elementId);
+            const jsonStr = JSON.stringify(data, null, 2);
+            element.textContent = jsonStr.substring(0, 2000) + (jsonStr.length > 2000 ? '...' : '');
+        }
+
+        async function testConnection() {
+            try {
+                const response = await fetch(`${baseUrl}/`);
+                const text = await response.text();
+                showStatus('connection-status', `✓ API连接成功 (${response.status})`, 'success');
+                console.log('API响应:', text.substring(0, 200));
+            } catch (error) {
+                showStatus('connection-status', `✗ API连接失败: ${error.message}`, 'error');
+                console.error('连接错误:', error);
+            }
+        }
+
+        async function testGraphData() {
+            try {
+                const response = await fetch(`${baseUrl}/api/v1/graph/data`);
+                const data = await response.json();
+                showStatus('graph-data-status',
+                    `✓ 图谱数据获取成功 (${data.nodes.length} 节点, ${data.links.length} 边)`, 'success');
+                console.log('图谱数据:', data);
+            } catch (error) {
+                showStatus('graph-data-status', `✗ 图谱数据获取失败: ${error.message}`, 'error');
+                console.error('图谱数据错误:', error);
+            }
+        }
+
+        async function testStaticFiles() {
+            const files = [
+                '/static/js/graph.js',
+                '/static/js/exam_cart.js',
+                '/static/js/question_bank.js'
+            ];
+
+            let results = [];
+            for (const file of files) {
+                try {
+                    const response = await fetch(`${baseUrl}${file}`);
+                    if (response.ok) {
+                        results.push(`✓ ${file}`);
+                    } else {
+                        results.push(`✗ ${file} (${response.status})`);
+                    }
+                } catch (error) {
+                    results.push(`✗ ${file} (${error.message})`);
+                }
+            }
+
+            showStatus('static-files-status', results.join('<br>'), results.some(r => r.includes('✓')) ? 'success' : 'error');
+        }
+
+        async function loadAndDisplayGraphData() {
+            try {
+                const response = await fetch(`${baseUrl}/api/v1/graph/data`);
+                const data = await response.json();
+
+                showStatus('graph-data-status',
+                    `✓ 数据加载成功: ${data.nodes.length} 节点, ${data.links.length} 边`, 'success');
+
+                // 显示节点统计
+                const levelStats = {};
+                data.nodes.forEach(node => {
+                    const level = node.level;
+                    levelStats[level] = (levelStats[level] || 0) + 1;
+                });
+
+                // 显示边的类型统计
+                const linkStats = {};
+                data.links.forEach(link => {
+                    const type = link.type;
+                    linkStats[type] = (linkStats[type] || 0) + 1;
+                });
+
+                const summary = {
+                    totalNodes: data.nodes.length,
+                    totalLinks: data.links.length,
+                    nodesByLevel: levelStats,
+                    linksByType: linkStats,
+                    sampleNodes: data.nodes.slice(0, 3)
+                };
+
+                showData('graph-data-display', summary);
+                console.log('完整数据:', data);
+
+            } catch (error) {
+                showStatus('graph-data-status', `✗ 数据加载失败: ${error.message}`, 'error');
+                console.error('数据加载错误:', error);
+            }
+        }
+
+        async function testGraphRendering() {
+            const graphDiv = document.getElementById('graph-test');
+            const statusDiv = document.getElementById('graph-rendering-status');
+
+            try {
+                // 清空之前的内容
+                graphDiv.innerHTML = '<div class="loading">正在加载图谱数据...</div>';
+
+                // 获取数据
+                const response = await fetch(`${baseUrl}/api/v1/graph/data`);
+                const data = await response.json();
+
+                // 清空并准备SVG
+                graphDiv.innerHTML = '';
+
+                // 创建SVG
+                const width = graphDiv.clientWidth;
+                const height = 400;
+
+                const svg = d3.select('#graph-test')
+                    .append('svg')
+                    .attr('width', width)
+                    .attr('height', height);
+
+                // 只显示domain节点
+                const domainNodes = data.nodes.filter(n => n.level === 0);
+
+                if (domainNodes.length === 0) {
+                    throw new Error('没有找到domain节点');
+                }
+
+                // 创建力导向模拟
+                const simulation = d3.forceSimulation(domainNodes)
+                    .force('charge', d3.forceManyBody().strength(-300))
+                    .force('center', d3.forceCenter(width / 2, height / 2))
+                    .force('collision', d3.forceCollide().radius(30));
+
+                // 绘制节点
+                const node = svg.selectAll('.node')
+                    .data(domainNodes)
+                    .enter()
+                    .append('g')
+                    .attr('class', 'node');
+
+                node.append('circle')
+                    .attr('r', 25)
+                    .attr('fill', '#93c5fd')
+                    .attr('stroke', '#fff')
+                    .attr('stroke-width', 2);
+
+                node.append('text')
+                    .text(d => d.name)
+                    .attr('text-anchor', 'middle')
+                    .attr('dy', 40)
+                    .attr('font-size', '12px')
+                    .attr('fill', '#333');
+
+                // 更新位置
+                simulation.on('tick', () => {
+                    node.attr('transform', d => `translate(${d.x},${d.y})`);
+                });
+
+                showStatus('graph-rendering-status',
+                    `✓ 图谱渲染成功: 显示了 ${domainNodes.length} 个学科节点`, 'success');
+
+                console.log('渲染的节点:', domainNodes);
+
+            } catch (error) {
+                graphDiv.innerHTML = `<div class="loading" style="color: red;">渲染失败: ${error.message}</div>`;
+                showStatus('graph-rendering-status', `✗ 图谱渲染失败: ${error.message}`, 'error');
+                console.error('渲染错误:', error);
+            }
+        }
+
+        async function testQuestionData() {
+            try {
+                const response = await fetch(`${baseUrl}/api/v1/questions/all?limit=5`);
+                const data = await response.json();
+
+                showStatus('question-data-status',
+                    `✓ 题目数据获取成功: 总共${data.total}道题，显示${data.data.length}道`, 'success');
+
+                console.log('题目数据:', data);
+
+                if (data.data.length > 0) {
+                    const sampleQuestion = data.data[0];
+                    console.log('示例题目:', sampleQuestion);
+                }
+
+            } catch (error) {
+                showStatus('question-data-status', `✗ 题目数据获取失败: ${error.message}`, 'error');
+                console.error('题目数据错误:', error);
+            }
+        }
+
+        async function testNodeSearch() {
+            try {
+                const response = await fetch(`${baseUrl}/api/v1/nodes/search?q=糖&limit=5`);
+                const data = await response.json();
+
+                // nodes/search 直接返回数组，不需要包装
+                const results = Array.isArray(data) ? data : [];
+
+                showStatus('question-data-status',
+                    `✓ 节点搜索成功: 找到${results.length}个相关节点`, 'success');
+
+                console.log('搜索结果:', data);
+
+                if (results.length > 0) {
+                    const sampleNode = results[0];
+                    console.log('示例节点:', sampleNode);
+                }
+
+            } catch (error) {
+                showStatus('question-data-status', `✗ 节点搜索失败: ${error.message}`, 'error');
+                console.error('节点搜索错误:', error);
+            }
+        }
+
+        // 测试图谱性能
+        async function testGraphPerformance() {
+            try {
+                showStatus('question-data-status', '正在测试图谱加载性能...', 'info');
+
+                const startTime = performance.now();
+
+                const response = await fetch(`${baseUrl}/api/v1/graph/data`);
+
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+
+                const data = await response.json();
+
+                const endTime = performance.now();
+                const loadTime = (endTime - startTime).toFixed(2);
+
+                const stats = {
+                    loadTime: `${loadTime}ms`,
+                    totalNodes: data.nodes.length,
+                    totalLinks: data.links.length,
+                    domainNodes: data.nodes.filter(n => n.level === 0).length,
+                    level1Nodes: data.nodes.filter(n => n.level === 1).length,
+                    level2Nodes: data.nodes.filter(n => n.level === 2).length,
+                    level3Nodes: data.nodes.filter(n => n.level === 3).length,
+                    sampleNodes: data.nodes.slice(0, 3)
+                };
+
+                const statusMsg = `✓ 图谱加载成功 (${loadTime}ms) - ${data.nodes.length}节点, ${data.links.length}边`;
+                const statusType = loadTime < 5000 ? 'success' : loadTime < 10000 ? 'info' : 'error';
+
+                showStatus('question-data-status', statusMsg, statusType);
+                console.log('图谱统计:', stats);
+                showData('diagnose-result', stats);
+
+            } catch (error) {
+                showStatus('question-data-status', `✗ 图谱性能测试失败: ${error.message}`, 'error');
+                console.error('图谱性能错误:', error);
+            }
+        }
+
+        // 诊断图谱数据
+        async function diagnoseGraph() {
+            try {
+                const resultDiv = document.getElementById('diagnose-result');
+                resultDiv.textContent = '正在诊断...';
+
+                const startTime = performance.now();
+                const response = await fetch(`${baseUrl}/api/v1/graph/data`);
+
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+
+                const data = await response.json();
+                const endTime = performance.now();
+
+                const issues = [];
+
+                // 检查数据完整性
+                if (!data.nodes || data.nodes.length === 0) {
+                    issues.push('❌ 节点数据为空');
+                }
+
+                if (!data.links || data.links.length === 0) {
+                    issues.push('❌ 边数据为空');
+                }
+
+                // 检查节点结构
+                const nodesWithoutPath = data.nodes.filter(n => !n.path);
+                if (nodesWithoutPath.length > 0) {
+                    issues.push(`⚠️  ${nodesWithoutPath.length} 个节点缺少 path 属性`);
+                }
+
+                const nodesWithoutDomain = data.nodes.filter(n => !n.domain);
+                if (nodesWithoutDomain.length > 0) {
+                    issues.push(`⚠️  ${nodesWithoutDomain.length} 个节点缺少 domain 属性`);
+                }
+
+                // 检查边结构
+                const linksWithoutType = data.links.filter(l => !l.type);
+                if (linksWithoutType.length > 0) {
+                    issues.push(`⚠️  ${linksWithoutType.length} 条边缺少 type 属性`);
+                }
+
+                // 统计各层节点
+                const levelCounts = {};
+                data.nodes.forEach(n => {
+                    levelCounts[n.level] = (levelCounts[n.level] || 0) + 1;
+                });
+
+                // 统计边类型
+                const linkTypeCounts = {};
+                data.links.forEach(l => {
+                    linkTypeCounts[l.type] = (linkTypeCounts[l.type] || 0) + 1;
+                });
+
+                const loadTime = (endTime - startTime).toFixed(2);
+
+                const report = {
+                    loadTime: `${loadTime}ms`,
+                    performanceRating: loadTime < 3000 ? '✓ 优秀' : loadTime < 10000 ? '⚠️ 一般' : '❌ 较慢',
+                    totalNodes: data.nodes.length,
+                    totalLinks: data.links.length,
+                    nodesByLevel: levelCounts,
+                    linksByType: linkTypeCounts,
+                    issues: issues.length > 0 ? issues : ['✓ 无明显问题'],
+                    sampleDomainNodes: data.nodes.filter(n => n.level === 0).slice(0, 3)
+                };
+
+                resultDiv.textContent = JSON.stringify(report, null, 2);
+                console.log('诊断报告:', report);
+
+            } catch (error) {
+                document.getElementById('diagnose-result').textContent = `诊断失败: ${error.message}`;
+                console.error('诊断错误:', error);
+            }
+        }
+
+        // 页面加载时自动运行基础测试
+        window.onload = function() {
+            console.log('调试页面已加载');
+            console.log('当前端口:', currentPort);
+            console.log('API基础URL:', baseUrl);
+
+            // 自动测试连接
+            testConnection();
+        };
+    </script>
+</body>
+</html>

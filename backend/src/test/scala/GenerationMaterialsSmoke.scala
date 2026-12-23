@@ -30,6 +30,12 @@ object GenerationMaterialsSmoke extends IOApp.Simple:
       links <- db.read(ChunkNodeTable.list)
       _ <- IO(assert(rollback.isLeft && links.size==2))
       _ <- db.transaction(c=>SaveChunkNodesMessage(book,List(chunk.id),Nil).plan(c))
+      imported <- db.transaction(c=>ImportStaticChunkNodesMessage("test-seed",List(ChunkNode(book,chunk.id,selected.head))).plan(c))
+      repeated <- db.transaction(c=>ImportStaticChunkNodesMessage("test-seed",List(ChunkNode(book,chunk.id,selected.head))).plan(c))
+      _ <- IO(assert(imported==1 && repeated==0))
+      _ <- db.transaction(c=>SaveChunkNodesMessage(book,List(chunk.id),Nil).plan(c))
+      afterClear <- db.transaction(c=>ImportStaticChunkNodesMessage("test-seed",List(ChunkNode(book,chunk.id,selected.head))).plan(c))
+      _ <- IO(assert(afterClear==0))
       rejected <- db.read(c=>ResolveGenerationMaterialMessage(source).plan(c)).attempt
       _ <- IO(assert(rejected.isLeft))
       pasted <- db.read(c=>ResolveGenerationMaterialMessage(source.copy(mode=MaterialMode.PastedText)).plan(c))

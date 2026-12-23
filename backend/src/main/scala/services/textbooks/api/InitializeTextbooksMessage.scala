@@ -11,4 +11,4 @@ object InitializeTextbooksMessage:
     bank.transaction(c=>TextbookTable.initialize(c) *> TextbookTable.list(c)).flatMap { books =>
       if books.nonEmpty then IO.unit
       else TextbookAssets.load(root).flatMap(data=>bank.transaction(c=>data.traverse_(TextbookTable.insert(c,_))))
-    }
+    } *> services.textbooks.utils.StaticChunkNodes.load.flatMap(links=>bank.transaction(c=>ImportStaticChunkNodesMessage("textbook-chunk-nodes-v1",links).plan(c))).void

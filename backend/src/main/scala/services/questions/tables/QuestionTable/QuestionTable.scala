@@ -3,7 +3,9 @@ import cats.effect.IO
 import java.sql.{Connection, ResultSet, Timestamp, Types}
 import io.circe.syntax.*
 import io.circe.parser.decode
-import services.questions.objects.*
+import services.questions.objects.question.*
+import services.questions.objects.classification.*
+import services.questions.objects.partition.*
 import services.textbooks.objects.textbook.ChunkId
 import services.system.database.JdbcSupport
 
@@ -25,7 +27,7 @@ object QuestionTable:
       p.setString(6,CognitiveLevel.toString(q.content.cognitiveLevel)); p.setString(7,QuestionSource.toString(q.provenance.source))
       p.setString(8,q.provenance.sourceFile.orNull); p.setString(9,q.provenance.examName.orNull)
       q.provenance.year.fold(p.setNull(10,Types.INTEGER))(p.setInt(10,_))
-      p.setString(11,q.provenance.textbookChunkIds.asJson.noSpaces); p.setString(12,QualityLevel.toString(q.quality))
+      p.setString(11,q.provenance.textbookChunkIds.asJson.noSpaces); p.setString(12,"medium")
       p.setString(13,ReviewStatus.toString(q.reviewStatus)); p.setTimestamp(14,Timestamp.from(q.createdAt))
       q.updatedAt.fold(p.setNull(15,Types.TIMESTAMP))(t=>p.setTimestamp(15,Timestamp.from(t)))
       p.executeUpdate(); ()
@@ -47,6 +49,6 @@ object QuestionTable:
         enumValue(Difficulty.fromString(r.getString("difficulty"))),enumValue(CognitiveLevel.fromString(r.getString("cognitive_level")))),
       QuestionProvenance(enumValue(QuestionSource.fromString(r.getString("source"))),Option(r.getString("source_file")),
         Option(r.getString("exam_name")),optionalYear,decode[List[ChunkId]](r.getString("textbook_chunk_ids")).fold(throw _,identity)),
-      enumValue(QualityLevel.fromString(r.getString("quality"))),enumValue(ReviewStatus.fromString(r.getString("review_status"))),
+      enumValue(ReviewStatus.fromString(r.getString("review_status"))),
       r.getTimestamp("created_at").toInstant,Option(r.getTimestamp("updated_at")).map(_.toInstant))
 

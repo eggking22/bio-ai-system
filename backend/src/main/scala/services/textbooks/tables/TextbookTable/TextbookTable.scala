@@ -20,14 +20,15 @@ object TextbookTable:
   private val nodeInsert="INSERT INTO textbook_structure_nodes(book_id,id,parent_id,position,payload) VALUES (?,?,?,?,?)"
   private val chunkInsert="INSERT INTO textbook_chunks(book_id,id,position,payload) VALUES (?,?,?,?)"
   private val linkInsert="INSERT INTO textbook_chunk_paragraphs(book_id,chunk_id,paragraph_id,position) VALUES (?,?,?,?)"
-  def initialize(c: Connection): IO[Unit]=schemas.traverse_(sql=>JdbcSupport.statement(c,sql)(_.execute()).void)
+  def initialize(c: Connection): IO[Unit]=schemas.traverse_(sql=>JdbcSupport.statement(c,sql)(_.execute()).void) *> ChunkNodeTable.initialize(c)
   def list(c: Connection): IO[List[Textbook]]=JdbcSupport.statement(c,listSql)(p=>JdbcSupport.rows(p)(r=>decode[Textbook](r.getString(1)).fold(throw _,identity)))
   def load(c: Connection,id: TextbookId): IO[TextbookData]=for
     books <- list(c)
     book <- IO.fromOption(books.find(_.id==id))(new IllegalArgumentException("教材不存在"))
     nodes <- JdbcSupport.statement(c,nodesSql){p=>p.setString(1,id.value);JdbcSupport.rows(p)(r=>decode[TextbookStructureNode](r.getString(1)).fold(throw _,identity))}
+    links <- ChunkNodeTable.list(c)
     chunks <- JdbcSupport.statement(c,chunksSql){p=>p.setString(1,id.value);JdbcSupport.rows(p)(r=>decode[TextbookChunk](r.getString(1)).fold(throw _,identity))}
-  yield TextbookData(book,nodes,chunks)
+  yield TextbookData(book,nodes,chunks.map(ch=>ch.copy(nodeIds=links.filter(x=>x.textbookId==id && x.chunkId==ch.id).map(_.nodeId))))
   def insert(c: Connection,data: TextbookData): IO[Unit]=
     JdbcSupport.statement(c,bookInsert){p=>p.setString(1,data.book.id.value);p.setString(2,data.book.asJson.noSpaces);p.executeUpdate()}.void *>
     data.nodes.traverse_(n=>JdbcSupport.statement(c,nodeInsert){p=>

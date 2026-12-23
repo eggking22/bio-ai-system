@@ -1,3 +1,5 @@
+import GenerationSources from "../pages/GenerationSources";
+import QuestionGenerationPage from "../pages/QuestionGenerationPage";
 import TextbookSearchPage from "../pages/TextbookSearchPage";
 import LoginPage from "../pages/LoginPage/index";
 import SessionGate from "../../../shared/components/ui/SessionGate";
@@ -7,4 +9,4 @@ import QuestionBankPage from "../pages/QuestionBankPage/index";
 import "../../../shared/utils/styles.css";
 if(!location.pathname.startsWith("/teacher/"))location.replace("/teacher"+(location.pathname==="/"?"/login":location.pathname));
 document.title=(location.pathname.endsWith("/textbook-search")?"教材关键词检索":location.pathname.endsWith("/login")?"登录":location.pathname.endsWith("/question-bank")?"题库管理":"知识图谱")+" · 生物竞赛 AI 教辅";
-createRoot(document.getElementById("root")!).render(location.pathname.endsWith("/login")?<LoginPage/>:<SessionGate>{location.pathname.endsWith("/textbook-search")?<TextbookSearchPage/>:location.pathname.endsWith("/question-bank")?<QuestionBankPage/>:<KnowledgeGraphPage/>}</SessionGate>);
+createRoot(document.getElementById("root")!).render(location.pathname.endsWith("/login")?<LoginPage/>:<SessionGate>{location.pathname.endsWith("/textbook-generation")?<GenerationSources mode="section"/>:location.pathname.endsWith("/chunk-generation")?<GenerationSources mode="retrieval"/>:location.pathname.endsWith("/graph-generation")?<GenerationSources mode="graph"/>:location.pathname.endsWith("/question-generation")?<QuestionGenerationPage/>:location.pathname.endsWith("/textbook-search")?<TextbookSearchPage/>:location.pathname.endsWith("/question-bank")?<QuestionBankPage/>:<KnowledgeGraphPage/>}</SessionGate>);

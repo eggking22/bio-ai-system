@@ -3,10 +3,10 @@ package services.learning.objects
 import io.circe.{Decoder, Encoder}
 import io.circe.generic.semiauto.{deriveDecoder, deriveEncoder}
 import services.accounts.objects.AccountId
-import services.questions.objects.QuestionId
+import services.questions.objects.question.QuestionId
 import services.knowledge.objects.NodeId
 import java.time.Instant
-import services.questions.objects.Difficulty
+import services.questions.objects.classification.Difficulty
 
 /** 每学生每节点一条，数据库建立联合唯一约束。 */
 final case class NodeMastery(

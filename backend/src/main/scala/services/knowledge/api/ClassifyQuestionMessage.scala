@@ -3,7 +3,7 @@
 package services.knowledge.api
 
 import services.knowledge.objects.QuestionNode
-import services.questions.objects.QuestionId
+import services.questions.objects.question.QuestionId
 
 import cats.effect.IO
 import java.sql.Connection

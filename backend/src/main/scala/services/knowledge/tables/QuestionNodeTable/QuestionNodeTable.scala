@@ -3,7 +3,7 @@ import cats.effect.IO
 import java.sql.Connection
 import services.knowledge.objects.*
 import services.knowledge.objects.apiTypes.GraphQuestion
-import services.questions.objects.{Difficulty,ReviewStatus}
+import services.questions.objects.classification.{Difficulty,ReviewStatus}
 import services.questions.tables.QuestionTable
 import services.system.database.JdbcSupport
 

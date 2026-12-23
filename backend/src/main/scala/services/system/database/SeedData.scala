@@ -4,7 +4,8 @@ import io.circe.Json
 import io.circe.parser.decode
 import services.knowledge.objects.apiTypes.GraphLink
 import services.knowledge.objects.QuestionNode
-import services.questions.objects.{Question, LegacyStatementCorrection}
+import services.questions.objects.question.Question
+import services.questions.objects.classification.LegacyStatementCorrection
 
 /** 在事务开始前读取并解析迁移文件，事务内只接收已经类型化的数据。 */
 final case class SeedData(nodes: List[Json], links: List[GraphLink], questions: List[Question], assignments: List[QuestionNode], corrections: List[LegacyStatementCorrection])

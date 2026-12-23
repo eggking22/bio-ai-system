@@ -4,7 +4,9 @@ import java.sql.Connection
 import io.circe.Json
 import io.circe.syntax.*
 import services.questions.api.ListQuestionsMessage
-import services.questions.objects.*
+import services.questions.objects.question.*
+import services.questions.objects.classification.*
+import services.questions.objects.partition.*
 
 object QuestionsRoutes:
   val apiMessages: Map[String,(Json,Connection)=>IO[Json]] = Map(

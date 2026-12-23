@@ -15,3 +15,6 @@ data/
 __pycache__/
 
 backend/.idea/
+.env
+.env.*
+!.env.example

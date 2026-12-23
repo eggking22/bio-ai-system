@@ -3,7 +3,8 @@ import cats.effect.IO
 import cats.syntax.all.*
 import java.sql.Connection
 import services.system.api.APIMessage
-import services.questions.objects.{Question,LegacyStatementCorrection}
+import services.questions.objects.question.Question
+import services.questions.objects.classification.LegacyStatementCorrection
 import services.knowledge.objects.QuestionNode
 import services.questions.tables.QuestionTable
 import services.knowledge.tables.QuestionNodeTable

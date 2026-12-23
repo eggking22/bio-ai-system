@@ -2,10 +2,10 @@
 // 校验后保存为 pending；题目与节点关联写入须同事务。
 package services.questions.api
 
-import services.questions.objects.Question
-import services.questions.objects.QuestionContent
-import services.questions.objects.QuestionProvenance
-import services.questions.objects.PartitionId
+import services.questions.objects.question.Question
+import services.questions.objects.question.QuestionContent
+import services.questions.objects.question.QuestionProvenance
+import services.questions.objects.partition.PartitionId
 import services.knowledge.objects.NodeId
 
 import cats.effect.IO

@@ -1,7 +1,7 @@
 package services.exams.objects
 
 import services.knowledge.objects.NodeId
-import services.questions.objects.Difficulty
+import services.questions.objects.classification.Difficulty
 
 import io.circe.{Encoder, Decoder}
 import io.circe.generic.semiauto.{deriveEncoder, deriveDecoder}

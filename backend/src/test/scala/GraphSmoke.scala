@@ -5,7 +5,9 @@ import services.knowledge.tables.*
 import services.knowledge.api.*
 import services.knowledge.objects.*
 import services.questions.tables.*
-import services.questions.objects.*
+import services.questions.objects.question.*
+import services.questions.objects.classification.*
+import services.questions.objects.partition.*
 
 /** 隔离内存库：验证迁移幂等、挂载去重和未来题目的读取，不污染开发数据。 */
 object GraphSmoke extends IOApp.Simple:
@@ -35,7 +37,7 @@ object GraphSmoke extends IOApp.Simple:
         empty <- GetNodeQuestionsMessage(List(leaf.id)).plan(c)
         _ <- IO(assert(empty.questions.isEmpty))
         question = Question(QuestionId(1), QuestionContent(QuestionBody("酶能降低化学反应的活化能。", true), None),
-          QuestionProvenance(QuestionSource.Manual,None,None,None,Nil),QualityLevel.High,ReviewStatus.Approved,Instant.EPOCH,None)
+          QuestionProvenance(QuestionSource.Manual,None,None,None,Nil),ReviewStatus.Approved,Instant.EPOCH,None)
         _ <- QuestionTable.insert(c,question)
         relation = QuestionNode(question.id,NodeId(leaf.id),ClassificationConfidence.High)
         _ <- QuestionNodeTable.insert(c,relation) *> QuestionNodeTable.insert(c,relation)

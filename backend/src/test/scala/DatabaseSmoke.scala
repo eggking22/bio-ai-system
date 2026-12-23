@@ -4,7 +4,9 @@ import java.nio.file.Files
 import services.system.database.*
 import services.questions.api.*
 import services.questions.tables.QuestionTable
-import services.questions.objects.*
+import services.questions.objects.question.*
+import services.questions.objects.classification.*
+import services.questions.objects.partition.*
 import services.knowledge.tables.QuestionNodeTable
 import services.knowledge.objects.*
 

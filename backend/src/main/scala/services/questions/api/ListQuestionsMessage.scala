@@ -2,7 +2,9 @@ package services.questions.api
 import cats.effect.IO
 import java.sql.Connection
 import services.system.api.APIMessage
-import services.questions.objects.*
+import services.questions.objects.question.*
+import services.questions.objects.classification.*
+import services.questions.objects.partition.*
 import services.questions.tables.QuestionTable
 
 /** 题库管理只读查询；过滤值使用领域枚举，搜索按字面子串处理。 */

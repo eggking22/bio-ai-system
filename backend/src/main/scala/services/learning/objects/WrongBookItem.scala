@@ -3,7 +3,7 @@ package services.learning.objects
 import io.circe.{Decoder, Encoder}
 import io.circe.generic.semiauto.{deriveDecoder, deriveEncoder}
 import services.accounts.objects.AccountId
-import services.questions.objects.QuestionId
+import services.questions.objects.question.QuestionId
 import services.knowledge.objects.NodeId
 import java.time.Instant
 

@@ -1,6 +1,6 @@
 package services.imports.objects
 
-import services.questions.objects.QuestionContent
+import services.questions.objects.question.QuestionContent
 
 import io.circe.{Encoder, Decoder}
 import io.circe.generic.semiauto.{deriveEncoder, deriveDecoder}

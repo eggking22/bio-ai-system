@@ -2,7 +2,7 @@
 // 仅处理审核通过/拒绝；Edit/Reclassify 应使用独立消息，ReviewAction 在此需收窄（审核点）。
 package services.review.api
 
-import services.questions.objects.QuestionId
+import services.questions.objects.question.QuestionId
 import services.review.objects.ReviewAction
 import services.review.objects.ReviewLog
 import services.review.objects.ReviewerAttribution

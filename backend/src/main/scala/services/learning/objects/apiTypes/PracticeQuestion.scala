@@ -2,8 +2,8 @@ package services.learning.objects.apiTypes
 
 import io.circe.{Decoder, Encoder}
 import io.circe.generic.semiauto.{deriveDecoder, deriveEncoder}
-import services.questions.objects.QuestionId
-import services.questions.objects.Difficulty
+import services.questions.objects.question.QuestionId
+import services.questions.objects.classification.Difficulty
 import services.knowledge.objects.NodeId
 
 /** 学生作答前的题目投影，结构中不包含答案和解析。 */

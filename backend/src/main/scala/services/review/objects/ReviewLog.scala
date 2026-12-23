@@ -1,8 +1,8 @@
 package services.review.objects
 
 import java.time.Instant
-import services.questions.objects.Question
-import services.questions.objects.QuestionId
+import services.questions.objects.question.Question
+import services.questions.objects.question.QuestionId
 
 import io.circe.{Encoder, Decoder}
 import io.circe.generic.semiauto.{deriveEncoder, deriveDecoder}

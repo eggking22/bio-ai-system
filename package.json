@@ -1,0 +1,10 @@
+{
+  "name": "bio-ai-system",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:stop": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/dev-stop.ps1",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend run build && node frontend/scripts/check-graph.mjs"
+  }
+}

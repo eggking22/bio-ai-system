@@ -1,0 +1,12 @@
+# 本轮审核落实
+- 教师端与学生端使用同一后端、同一数据库和 system 连接/事务机制；accounts 管理统一身份，learning 管理学生学习数据。
+- 所有学生引用使用 AccountId，后台验证 Student 角色及记录归属。前端按 Account.role 分流页面，后端仍独立鉴权。
+- accounts 是新增的注册/登录服务。学生自主注册；教师注册要求服务端邀请凭据。此为安全边界设计，凭据签发与校验尚未实现。
+- 学生权限：Study、ReadOwnLearning；教师权限：ManageQuestions、GenerateQuestions、ReviewQuestions、ManageExams、ManageKnowledge。角色权限映射的执行放 accounts API；当前枚举不代表鉴权已经生效。
+- QuestionContent 的 difficulty 默认 Easy，cognitiveLevel 非 Option、默认 L0。JSON 缺字段也使用默认，显式 null/非法值不静默转换。原题迁移须显式 L0，迁移程序尚未实施。
+- Question 移除 partitionId，QuestionPartition 建立多对多；复合唯一键(question_id, partition_id)，双向外键；删除分区只删除关联，不删除题目。
+- Partition 用于来源批次、专题和教学用途分组，与知识点分类不同。移除 enabled；没有停用/归档需求时无需此状态。
+- 删除 TextbookEvidence 类型，QuestionProvenance.textbookChunkIds 与 GenerationMaterial.chunkIds 引用教材片段。通过 TextbookChunk 查询教材/章节/页码；片段 ID 应稳定，引用中的片段不能随意物理删除。
+- ExamSpec 保留用于原有自动组卷的输入条件，不是额外表；difficulty=None 表示不限制难度，与新题默认 Easy 不冲突。
+- 新增学习模型：AnswerRecord、RecentAnswerResult、NodeMastery、DiagnosticSession、WrongAnswer、WrongBookItem，以及对应 ID、状态枚举和不含答案的 PracticeQuestion。
+- 对象及表目录是设施准备，SQL、启动、注册、登录、权限执行和前端角色页面均尚未实现；不能把类型定义视为功能已复现。

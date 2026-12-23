@@ -1,0 +1,1990 @@
+[
+  {
+    "legacyId": 1,
+    "option": "A",
+    "questionId": 100101,
+    "statement": "心肌与消化道肌肉同属平滑肌。",
+    "answer": false
+  },
+  {
+    "legacyId": 1,
+    "option": "B",
+    "questionId": 100102,
+    "statement": "平滑肌与心肌同属于非随意肌,其舒缩活动受自主神经的调控。",
+    "answer": true
+  },
+  {
+    "legacyId": 1,
+    "option": "C",
+    "questionId": 100103,
+    "statement": "骨骼肌神经肌肉接头的兴奋传递过程中,Na+的净内流使终板膜发生去极化反应产生的终板电位可立即 引发动作电位。",
+    "answer": false
+  },
+  {
+    "legacyId": 1,
+    "option": "D",
+    "questionId": 100104,
+    "statement": "神经肌肉接头中,ACh的释放有Ca2+依赖性,且一般以囊泡为单位的量子式的方式释放。",
+    "answer": true
+  },
+  {
+    "legacyId": 2,
+    "option": "B",
+    "questionId": 100202,
+    "statement": "在一个心动周期中，房室瓣处于关闭状态的时期是心房收缩期。",
+    "answer": false
+  },
+  {
+    "legacyId": 2,
+    "option": "C",
+    "questionId": 100203,
+    "statement": "在一个心动周期中，房室瓣处于关闭状态的时期是整个心动周期。",
+    "answer": false
+  },
+  {
+    "legacyId": 2,
+    "option": "D",
+    "questionId": 100204,
+    "statement": "在一个心动周期中，房室瓣处于关闭状态的时期是心室收缩期。",
+    "answer": true
+  },
+  {
+    "legacyId": 2,
+    "option": "E",
+    "questionId": 100205,
+    "statement": "在一个心动周期中，房室瓣处于关闭状态的时期是心室舒张期。",
+    "answer": false
+  },
+  {
+    "legacyId": 3,
+    "option": "A",
+    "questionId": 100301,
+    "statement": "分泌褪黑素的内分泌细胞位于下丘脑。",
+    "answer": false
+  },
+  {
+    "legacyId": 3,
+    "option": "B",
+    "questionId": 100302,
+    "statement": "分泌褪黑素的内分泌细胞位于垂体。",
+    "answer": false
+  },
+  {
+    "legacyId": 3,
+    "option": "C",
+    "questionId": 100303,
+    "statement": "分泌褪黑素的内分泌细胞位于松果体。",
+    "answer": true
+  },
+  {
+    "legacyId": 3,
+    "option": "D",
+    "questionId": 100304,
+    "statement": "分泌褪黑素的内分泌细胞位于胰岛。",
+    "answer": false
+  },
+  {
+    "legacyId": 4,
+    "option": "A",
+    "questionId": 100401,
+    "statement": "除神经细胞外,其它所有细胞可以长期无限制传代培养。",
+    "answer": false
+  },
+  {
+    "legacyId": 4,
+    "option": "B",
+    "questionId": 100402,
+    "statement": "淋巴细胞可以长期传代培养,并可用来生产单克隆抗体。",
+    "answer": false
+  },
+  {
+    "legacyId": 4,
+    "option": "C",
+    "questionId": 100403,
+    "statement": "诱导多能干细胞( IPS) 可以体外长时间培养。",
+    "answer": true
+  },
+  {
+    "legacyId": 4,
+    "option": "D",
+    "questionId": 100404,
+    "statement": "只有在培养过程中发生恶化的细胞才可以无限培养。",
+    "answer": false
+  },
+  {
+    "legacyId": 5,
+    "option": "A",
+    "questionId": 100501,
+    "statement": "将实验动物分组并分别给予生理盐水和待研究激素以比较代谢速率的研究方法属于观察法。",
+    "answer": false
+  },
+  {
+    "legacyId": 5,
+    "option": "B",
+    "questionId": 100502,
+    "statement": "将实验动物分组并分别给予生理盐水和待研究激素以比较代谢速率的研究方法属于实验法。",
+    "answer": true
+  },
+  {
+    "legacyId": 5,
+    "option": "C",
+    "questionId": 100503,
+    "statement": "将实验动物分组并分别给予生理盐水和待研究激素以比较代谢速率的研究方法属于调查法。",
+    "answer": false
+  },
+  {
+    "legacyId": 5,
+    "option": "D",
+    "questionId": 100504,
+    "statement": "将实验动物分组并分别给予生理盐水和待研究激素以比较代谢速率的研究方法属于分类法。",
+    "answer": false
+  },
+  {
+    "legacyId": 6,
+    "option": "A",
+    "questionId": 100601,
+    "statement": "人体在炎热环境下的皮肤血管舒张不属于增加散热的调节方式。",
+    "answer": false
+  },
+  {
+    "legacyId": 6,
+    "option": "B",
+    "questionId": 100602,
+    "statement": "人体在炎热环境下的汗腺分泌增加不属于增加散热的调节方式。",
+    "answer": false
+  },
+  {
+    "legacyId": 6,
+    "option": "C",
+    "questionId": 100603,
+    "statement": "人体在炎热环境下的甲状腺激素分泌增加不属于增加散热的调节方式。",
+    "answer": true
+  },
+  {
+    "legacyId": 6,
+    "option": "D",
+    "questionId": 100604,
+    "statement": "人体在炎热环境下的骨骼肌不自主战栗不属于增加散热的调节方式。",
+    "answer": false
+  },
+  {
+    "legacyId": 7,
+    "option": "A",
+    "questionId": 100701,
+    "statement": "血糖浓度的相对稳定不属于机体维持内环境稳态的范畴。",
+    "answer": false
+  },
+  {
+    "legacyId": 7,
+    "option": "B",
+    "questionId": 100702,
+    "statement": "体温的恒定维持不属于机体维持内环境稳态的范畴。",
+    "answer": false
+  },
+  {
+    "legacyId": 7,
+    "option": "C",
+    "questionId": 100703,
+    "statement": "细胞内水分的平衡不属于机体维持内环境稳态的范畴。",
+    "answer": false
+  },
+  {
+    "legacyId": 7,
+    "option": "D",
+    "questionId": 100704,
+    "statement": "血浆pH值的剧烈波动不属于机体维持内环境稳态的范畴。",
+    "answer": true
+  },
+  {
+    "legacyId": 8,
+    "option": "A",
+    "questionId": 100801,
+    "statement": "人体生理功能的主要调节方式是神经调节、体液调节和自身调节。",
+    "answer": true
+  },
+  {
+    "legacyId": 8,
+    "option": "B",
+    "questionId": 100802,
+    "statement": "人体生理功能的主要调节方式是遗传调节、环境调节和激素调节。",
+    "answer": false
+  },
+  {
+    "legacyId": 8,
+    "option": "C",
+    "questionId": 100803,
+    "statement": "人体生理功能的主要调节方式是神经调节、激素调节和免疫调节。",
+    "answer": false
+  },
+  {
+    "legacyId": 8,
+    "option": "D",
+    "questionId": 100804,
+    "statement": "人体生理功能的主要调节方式是细胞调节、组织调节和器官调节。",
+    "answer": false
+  },
+  {
+    "legacyId": 9,
+    "option": "A",
+    "questionId": 100901,
+    "statement": "简单扩散需要消耗ATP能量。",
+    "answer": false
+  },
+  {
+    "legacyId": 9,
+    "option": "B",
+    "questionId": 100902,
+    "statement": "协助扩散需要消耗ATP能量。",
+    "answer": false
+  },
+  {
+    "legacyId": 9,
+    "option": "C",
+    "questionId": 100903,
+    "statement": "主动运输需要消耗ATP能量。",
+    "answer": true
+  },
+  {
+    "legacyId": 9,
+    "option": "D",
+    "questionId": 100904,
+    "statement": "渗透作用需要消耗ATP能量。",
+    "answer": false
+  },
+  {
+    "legacyId": 10,
+    "option": "A",
+    "questionId": 101001,
+    "statement": "神经细胞兴奋时动作电位的产生主要依赖于Na+内流。",
+    "answer": true
+  },
+  {
+    "legacyId": 10,
+    "option": "B",
+    "questionId": 101002,
+    "statement": "神经细胞兴奋时动作电位的产生主要依赖于K+外流。",
+    "answer": false
+  },
+  {
+    "legacyId": 10,
+    "option": "C",
+    "questionId": 101003,
+    "statement": "神经细胞兴奋时动作电位的产生主要依赖于Ca2+内流。",
+    "answer": false
+  },
+  {
+    "legacyId": 10,
+    "option": "D",
+    "questionId": 101004,
+    "statement": "神经细胞兴奋时动作电位的产生主要依赖于Cl-内流。",
+    "answer": false
+  },
+  {
+    "legacyId": 11,
+    "option": "A",
+    "questionId": 101101,
+    "statement": "肌细胞收缩的基本机制是肌动蛋白和肌球蛋白的分离。",
+    "answer": true
+  },
+  {
+    "legacyId": 11,
+    "option": "B",
+    "questionId": 101102,
+    "statement": "肌细胞收缩的基本机制是细胞膜的 depolarization。",
+    "answer": false
+  },
+  {
+    "legacyId": 11,
+    "option": "C",
+    "questionId": 101103,
+    "statement": "肌细胞收缩的基本机制是钙离子的释放。",
+    "answer": false
+  },
+  {
+    "legacyId": 11,
+    "option": "D",
+    "questionId": 101104,
+    "statement": "肌细胞收缩的基本机制是ATP的分解。",
+    "answer": false
+  },
+  {
+    "legacyId": 12,
+    "option": "A",
+    "questionId": 101201,
+    "statement": "腺苷酸环化酶（AC）通路与G蛋白偶联受体（GPCR）无关。",
+    "answer": false
+  },
+  {
+    "legacyId": 12,
+    "option": "B",
+    "questionId": 101202,
+    "statement": "磷脂酰肌醇（PI）通路与G蛋白偶联受体（GPCR）无关。",
+    "answer": false
+  },
+  {
+    "legacyId": 12,
+    "option": "C",
+    "questionId": 101203,
+    "statement": "酪氨酸激酶受体通路与G蛋白偶联受体（GPCR）无关。",
+    "answer": true
+  },
+  {
+    "legacyId": 12,
+    "option": "D",
+    "questionId": 101204,
+    "statement": "钙离子通道激活与G蛋白偶联受体（GPCR）无关。",
+    "answer": false
+  },
+  {
+    "legacyId": 13,
+    "option": "A",
+    "questionId": 101301,
+    "statement": "感染患者白细胞计数显著升高且中性粒细胞比例明显升高最可能提示急性细菌感染。",
+    "answer": true
+  },
+  {
+    "legacyId": 13,
+    "option": "B",
+    "questionId": 101302,
+    "statement": "感染患者白细胞计数显著升高且中性粒细胞比例明显升高最可能提示病毒感染。",
+    "answer": false
+  },
+  {
+    "legacyId": 13,
+    "option": "C",
+    "questionId": 101303,
+    "statement": "感染患者白细胞计数显著升高且中性粒细胞比例明显升高最可能提示过敏性反应。",
+    "answer": false
+  },
+  {
+    "legacyId": 13,
+    "option": "D",
+    "questionId": 101304,
+    "statement": "感染患者白细胞计数显著升高且中性粒细胞比例明显升高最可能提示自身免疫性疾病。",
+    "answer": false
+  },
+  {
+    "legacyId": 14,
+    "option": "A",
+    "questionId": 101401,
+    "statement": "血管收缩是止血的初始反应，有助于减少血流量。",
+    "answer": true
+  },
+  {
+    "legacyId": 14,
+    "option": "B",
+    "questionId": 101402,
+    "statement": "血小板聚集形成血栓，堵塞血管破损处。",
+    "answer": true
+  },
+  {
+    "legacyId": 14,
+    "option": "C",
+    "questionId": 101403,
+    "statement": "纤维蛋白原在凝血酶作用下转变为纤维蛋白，参与血栓形成。",
+    "answer": true
+  },
+  {
+    "legacyId": 14,
+    "option": "D",
+    "questionId": 101404,
+    "statement": "血液凝固过程中，只有内源性和外源性凝血途径同时参与才能形成稳定血栓。",
+    "answer": false
+  },
+  {
+    "legacyId": 15,
+    "option": "A",
+    "questionId": 101501,
+    "statement": "AB型血者的血清中不存在抗A抗体。",
+    "answer": false
+  },
+  {
+    "legacyId": 15,
+    "option": "B",
+    "questionId": 101502,
+    "statement": "AB型血者的血清中不存在抗B抗体。",
+    "answer": false
+  },
+  {
+    "legacyId": 15,
+    "option": "C",
+    "questionId": 101503,
+    "statement": "AB型血者的血清中不存在抗AB抗体。",
+    "answer": true
+  },
+  {
+    "legacyId": 15,
+    "option": "D",
+    "questionId": 101504,
+    "statement": "AB型血者的血清中不存在抗O抗体。",
+    "answer": false
+  },
+  {
+    "legacyId": 16,
+    "option": "A",
+    "questionId": 101601,
+    "statement": "对于血清中存在抗B抗体的A型血受血者，最适合输注的血液类型是A型血。",
+    "answer": false
+  },
+  {
+    "legacyId": 16,
+    "option": "B",
+    "questionId": 101602,
+    "statement": "对于血清中存在抗B抗体的A型血受血者，最适合输注的血液类型是B型血。",
+    "answer": false
+  },
+  {
+    "legacyId": 16,
+    "option": "C",
+    "questionId": 101603,
+    "statement": "对于血清中存在抗B抗体的A型血受血者，最适合输注的血液类型是AB型血。",
+    "answer": false
+  },
+  {
+    "legacyId": 16,
+    "option": "D",
+    "questionId": 101604,
+    "statement": "对于血清中存在抗B抗体的A型血受血者，最适合输注的血液类型是O型血。",
+    "answer": true
+  },
+  {
+    "legacyId": 17,
+    "option": "A",
+    "questionId": 101701,
+    "statement": "右心房和右心室之间唯一的连接通道是房室瓣。",
+    "answer": false
+  },
+  {
+    "legacyId": 17,
+    "option": "B",
+    "questionId": 101702,
+    "statement": "右心房和右心室之间唯一的连接通道是动脉瓣。",
+    "answer": false
+  },
+  {
+    "legacyId": 17,
+    "option": "C",
+    "questionId": 101703,
+    "statement": "右心房和右心室之间唯一的连接通道是肺动脉。",
+    "answer": false
+  },
+  {
+    "legacyId": 17,
+    "option": "D",
+    "questionId": 101704,
+    "statement": "右心房和右心室之间唯一的连接通道是房室管。",
+    "answer": true
+  },
+  {
+    "legacyId": 18,
+    "option": "A",
+    "questionId": 101801,
+    "statement": "在动脉、毛细血管、静脉和微动脉中，管壁弹性最大的是动脉。",
+    "answer": true
+  },
+  {
+    "legacyId": 18,
+    "option": "B",
+    "questionId": 101802,
+    "statement": "在动脉、毛细血管、静脉和微动脉中，管壁弹性最大的是毛细血管。",
+    "answer": false
+  },
+  {
+    "legacyId": 18,
+    "option": "C",
+    "questionId": 101803,
+    "statement": "在动脉、毛细血管、静脉和微动脉中，管壁弹性最大的是静脉。",
+    "answer": false
+  },
+  {
+    "legacyId": 18,
+    "option": "D",
+    "questionId": 101804,
+    "statement": "在动脉、毛细血管、静脉和微动脉中，管壁弹性最大的是微动脉。",
+    "answer": false
+  },
+  {
+    "legacyId": 19,
+    "option": "A",
+    "questionId": 101901,
+    "statement": "肾上腺素引起家兔心率增加主要归因于其激活心脏的β1受体。",
+    "answer": true
+  },
+  {
+    "legacyId": 19,
+    "option": "B",
+    "questionId": 101902,
+    "statement": "肾上腺素引起家兔心率增加主要归因于其激活心脏的α1受体。",
+    "answer": false
+  },
+  {
+    "legacyId": 19,
+    "option": "C",
+    "questionId": 101903,
+    "statement": "肾上腺素引起家兔心率增加主要归因于其激活心脏的β2受体。",
+    "answer": false
+  },
+  {
+    "legacyId": 19,
+    "option": "D",
+    "questionId": 101904,
+    "statement": "肾上腺素引起家兔心率增加主要归因于其激活心脏的α2受体。",
+    "answer": false
+  },
+  {
+    "legacyId": 20,
+    "option": "A",
+    "questionId": 102001,
+    "statement": "肾脏毛细血管前括约肌的主要功能是增加毛细血管血压。",
+    "answer": false
+  },
+  {
+    "legacyId": 20,
+    "option": "B",
+    "questionId": 102002,
+    "statement": "肾脏毛细血管前括约肌的主要功能是减少肾小球滤过率。",
+    "answer": false
+  },
+  {
+    "legacyId": 20,
+    "option": "C",
+    "questionId": 102003,
+    "statement": "肾脏毛细血管前括约肌的主要功能是调节肾血流量。",
+    "answer": true
+  },
+  {
+    "legacyId": 20,
+    "option": "D",
+    "questionId": 102004,
+    "statement": "肾脏毛细血管前括约肌的主要功能是促进尿液生成。",
+    "answer": false
+  },
+  {
+    "legacyId": 21,
+    "option": "A",
+    "questionId": 102101,
+    "statement": "肺通气的动力来源是肺内气压。",
+    "answer": false
+  },
+  {
+    "legacyId": 21,
+    "option": "B",
+    "questionId": 102102,
+    "statement": "肺通气的动力来源是大气压。",
+    "answer": false
+  },
+  {
+    "legacyId": 21,
+    "option": "C",
+    "questionId": 102103,
+    "statement": "肺通气的动力来源是胸内压。",
+    "answer": true
+  },
+  {
+    "legacyId": 21,
+    "option": "D",
+    "questionId": 102104,
+    "statement": "肺通气的动力来源是肺回缩力。",
+    "answer": false
+  },
+  {
+    "legacyId": 22,
+    "option": "A",
+    "questionId": 102201,
+    "statement": "血液中CO2浓度升高会引起呼吸频率增加。",
+    "answer": true
+  },
+  {
+    "legacyId": 22,
+    "option": "B",
+    "questionId": 102202,
+    "statement": "血液中CO2浓度升高会引起呼吸深度增加。",
+    "answer": false
+  },
+  {
+    "legacyId": 22,
+    "option": "C",
+    "questionId": 102203,
+    "statement": "血液中CO2浓度升高会引起呼吸肌收缩力增强。",
+    "answer": false
+  },
+  {
+    "legacyId": 22,
+    "option": "D",
+    "questionId": 102204,
+    "statement": "血液中CO2浓度升高会引起呼吸中枢兴奋性降低。",
+    "answer": false
+  },
+  {
+    "legacyId": 23,
+    "option": "A",
+    "questionId": 102301,
+    "statement": "血红蛋白在肺部与氧气结合后其携带氧的能力会降低。",
+    "answer": false
+  },
+  {
+    "legacyId": 23,
+    "option": "B",
+    "questionId": 102302,
+    "statement": "血红蛋白在肺部与氧气结合后其携带氧的能力会不变。",
+    "answer": false
+  },
+  {
+    "legacyId": 23,
+    "option": "C",
+    "questionId": 102303,
+    "statement": "血红蛋白在肺部与氧气结合后其携带氧的能力会升高。",
+    "answer": true
+  },
+  {
+    "legacyId": 23,
+    "option": "D",
+    "questionId": 102304,
+    "statement": "血红蛋白在肺部与氧气结合后其携带氧的能力会先降低后升高。",
+    "answer": false
+  },
+  {
+    "legacyId": 24,
+    "option": "A",
+    "questionId": 102401,
+    "statement": "O2在血液中的运输以物理溶解为主。",
+    "answer": false
+  },
+  {
+    "legacyId": 24,
+    "option": "B",
+    "questionId": 102402,
+    "statement": "CO2在血液中的运输以物理溶解为主。",
+    "answer": true
+  },
+  {
+    "legacyId": 24,
+    "option": "C",
+    "questionId": 102403,
+    "statement": "N2在血液中的运输以物理溶解为主。",
+    "answer": false
+  },
+  {
+    "legacyId": 24,
+    "option": "D",
+    "questionId": 102404,
+    "statement": "H2在血液中的运输以物理溶解为主。",
+    "answer": false
+  },
+  {
+    "legacyId": 25,
+    "option": "A",
+    "questionId": 102501,
+    "statement": "验证低纤维饮食通过影响肠屏障功能导致产丁酸菌减少的合适方法是在低纤维饮食组饮食中添加人工合成的丁酸盐，观察产丁酸菌比例和 zonulin 水平的变化。",
+    "answer": true
+  },
+  {
+    "legacyId": 25,
+    "option": "B",
+    "questionId": 102502,
+    "statement": "验证低纤维饮食通过影响肠屏障功能导致产丁酸菌减少的合适方法是将高纤维饮食组的产丁酸菌移植到低纤维饮食组的肠道中，观察低纤维饮食组 zonulin 水平的变化。",
+    "answer": false
+  },
+  {
+    "legacyId": 25,
+    "option": "C",
+    "questionId": 102503,
+    "statement": "验证低纤维饮食通过影响肠屏障功能导致产丁酸菌减少的合适方法是在低纤维饮食组饮食中补充益生元（如菊粉），观察产丁酸菌比例和 zonulin 水平的变化。",
+    "answer": false
+  },
+  {
+    "legacyId": 25,
+    "option": "D",
+    "questionId": 102504,
+    "statement": "验证低纤维饮食通过影响肠屏障功能导致产丁酸菌减少的合适方法是比较高纤维饮食组和低纤维饮食组肠道上皮细胞紧密连接蛋白的表达水平，观察其与产丁酸菌比例的相关性。",
+    "answer": false
+  },
+  {
+    "legacyId": 26,
+    "option": "A",
+    "questionId": 102601,
+    "statement": "胃大部切除且胃酸分泌显著减少的患者服用含消化酶和胆盐的制剂最可能仍无法有效解决蛋白质消化不良导致的吸收障碍。",
+    "answer": false
+  },
+  {
+    "legacyId": 26,
+    "option": "B",
+    "questionId": 102602,
+    "statement": "胃大部切除且胃酸分泌显著减少的患者服用含消化酶和胆盐的制剂最可能仍无法有效解决脂肪消化不良导致的吸收障碍。",
+    "answer": false
+  },
+  {
+    "legacyId": 26,
+    "option": "C",
+    "questionId": 102603,
+    "statement": "胃大部切除且胃酸分泌显著减少的患者服用含消化酶和胆盐的制剂最可能仍无法有效解决碳水化合物消化不良导致的吸收障碍。",
+    "answer": false
+  },
+  {
+    "legacyId": 26,
+    "option": "D",
+    "questionId": 102604,
+    "statement": "胃大部切除且胃酸分泌显著减少的患者服用含消化酶和胆盐的制剂最可能仍无法有效解决维生素B12吸收障碍。",
+    "answer": true
+  },
+  {
+    "legacyId": 27,
+    "option": "A",
+    "questionId": 102701,
+    "statement": "人类消化系统更适应快速消化植物纤维，而草食性动物更适应缓慢发酵消化。",
+    "answer": false
+  },
+  {
+    "legacyId": 27,
+    "option": "B",
+    "questionId": 102702,
+    "statement": "人类消化系统更适应高蛋白低碳水饮食，而草食性动物更适应高纤维低碳水饮食。",
+    "answer": false
+  },
+  {
+    "legacyId": 27,
+    "option": "C",
+    "questionId": 102703,
+    "statement": "人类胃酸主要作用是杀菌，而草食性动物胃酸主要作用是分解蛋白质。",
+    "answer": false
+  },
+  {
+    "legacyId": 27,
+    "option": "D",
+    "questionId": 102704,
+    "statement": "人类消化系统更适应单胃消化，而草食性动物消化系统具有多胃结构和微生物发酵功能。",
+    "answer": true
+  },
+  {
+    "legacyId": 28,
+    "option": "A",
+    "questionId": 102801,
+    "statement": "小肠上皮细胞通过调节AQP1表达来维持细胞内渗透压恒定。",
+    "answer": false
+  },
+  {
+    "legacyId": 28,
+    "option": "B",
+    "questionId": 102802,
+    "statement": "小肠上皮细胞通过调节AQP1表达来适应肠腔内营养物质浓度变化。",
+    "answer": false
+  },
+  {
+    "legacyId": 28,
+    "option": "C",
+    "questionId": 102803,
+    "statement": "小肠上皮细胞通过调节AQP1表达来防止水分过度流失或过量摄入。",
+    "answer": true
+  },
+  {
+    "legacyId": 28,
+    "option": "D",
+    "questionId": 102804,
+    "statement": "小肠上皮细胞通过调节AQP1表达来优化消化酶的运输效率。",
+    "answer": false
+  },
+  {
+    "legacyId": 29,
+    "option": "A",
+    "questionId": 102901,
+    "statement": "The bird's metabolic rate increases to shiver and generate heat due to the cold environment。",
+    "answer": false
+  },
+  {
+    "legacyId": 29,
+    "option": "B",
+    "questionId": 102902,
+    "statement": "The bird's metabolic rate increases to synthesize more insulation proteins to maintain body temperature。",
+    "answer": false
+  },
+  {
+    "legacyId": 29,
+    "option": "C",
+    "questionId": 102903,
+    "statement": "The bird's metabolic rate increases to activate non-shivering thermogenesis in brown adipose tissue。",
+    "answer": true
+  },
+  {
+    "legacyId": 29,
+    "option": "D",
+    "questionId": 102904,
+    "statement": "The bird's metabolic rate increases to conserve energy by reducing non-essential activities。",
+    "answer": false
+  },
+  {
+    "legacyId": 30,
+    "option": "A",
+    "questionId": 103001,
+    "statement": "The elephant has a larger body mass, requiring a higher metabolic rate to maintain homeostasis。",
+    "answer": true
+  },
+  {
+    "legacyId": 30,
+    "option": "B",
+    "questionId": 103002,
+    "statement": "The mouse has a higher surface area-to-volume ratio, leading to greater heat loss and higher metabolic rate。",
+    "answer": false
+  },
+  {
+    "legacyId": 30,
+    "option": "C",
+    "questionId": 103003,
+    "statement": "The elephant has a more efficient respiratory system, allowing for higher metabolic rates with less oxygen consumption。",
+    "answer": false
+  },
+  {
+    "legacyId": 30,
+    "option": "D",
+    "questionId": 103004,
+    "statement": "The mouse has a higher basal metabolic rate due to its higher activity level in maintaining body temperature。",
+    "answer": false
+  },
+  {
+    "legacyId": 31,
+    "option": "A",
+    "questionId": 103101,
+    "statement": "Compared with a high-fat meal under the same cold conditions, a high-carbohydrate meal is more likely to cause Increased non-shivering thermogenesis due to higher glucose availability。",
+    "answer": true
+  },
+  {
+    "legacyId": 31,
+    "option": "B",
+    "questionId": 103102,
+    "statement": "Compared with a high-fat meal under the same cold conditions, a high-carbohydrate meal is more likely to cause Increased shivering due to higher lipid breakdown。",
+    "answer": false
+  },
+  {
+    "legacyId": 31,
+    "option": "C",
+    "questionId": 103103,
+    "statement": "Compared with a high-fat meal under the same cold conditions, a high-carbohydrate meal is more likely to cause Decreased metabolic rate due to higher insulin levels。",
+    "answer": false
+  },
+  {
+    "legacyId": 31,
+    "option": "D",
+    "questionId": 103104,
+    "statement": "Compared with a high-fat meal under the same cold conditions, a high-carbohydrate meal is more likely to cause Increased metabolic rate due to higher ATP production from carbohydrates。",
+    "answer": false
+  },
+  {
+    "legacyId": 32,
+    "option": "A",
+    "questionId": 103201,
+    "statement": "Thyroid hormones increase the number of mitochondria in cells, leading to higher metabolic rate。",
+    "answer": false
+  },
+  {
+    "legacyId": 32,
+    "option": "B",
+    "questionId": 103202,
+    "statement": "Thyroid hormones increase the activity of metabolic enzymes, leading to higher metabolic rate。",
+    "answer": true
+  },
+  {
+    "legacyId": 32,
+    "option": "C",
+    "questionId": 103203,
+    "statement": "Thyroid hormones increase the body's basal metabolic rate by enhancing non-essential activities。",
+    "answer": false
+  },
+  {
+    "legacyId": 32,
+    "option": "D",
+    "questionId": 103204,
+    "statement": "Thyroid hormones increase the body's metabolic rate by promoting the breakdown of proteins into glucose。",
+    "answer": false
+  },
+  {
+    "legacyId": 33,
+    "option": "A",
+    "questionId": 103301,
+    "statement": "当某非蛋白质物质的清除率等于肾小球滤过率时，其清除主要依赖肾小管的重吸收。",
+    "answer": false
+  },
+  {
+    "legacyId": 33,
+    "option": "B",
+    "questionId": 103302,
+    "statement": "当某非蛋白质物质的清除率等于肾小球滤过率时，其清除主要依赖肾小管和集合管的分泌。",
+    "answer": false
+  },
+  {
+    "legacyId": 33,
+    "option": "C",
+    "questionId": 103303,
+    "statement": "当某非蛋白质物质的清除率等于肾小球滤过率时，其清除主要依赖肾小管和集合管的分泌和重吸收的综合作用。",
+    "answer": false
+  },
+  {
+    "legacyId": 33,
+    "option": "D",
+    "questionId": 103304,
+    "statement": "当某非蛋白质物质的清除率等于肾小球滤过率时，其清除主要依赖肾小球滤过。",
+    "answer": true
+  },
+  {
+    "legacyId": 34,
+    "option": "A",
+    "questionId": 103401,
+    "statement": "在肾小球滤过率、肾血流量和髓质渗透压梯度均正常但水重吸收下降时，尿液变化最可能是尿量减少，尿比重升高。",
+    "answer": false
+  },
+  {
+    "legacyId": 34,
+    "option": "B",
+    "questionId": 103402,
+    "statement": "在肾小球滤过率、肾血流量和髓质渗透压梯度均正常但水重吸收下降时，尿液变化最可能是尿量增加，尿比重降低。",
+    "answer": true
+  },
+  {
+    "legacyId": 34,
+    "option": "C",
+    "questionId": 103403,
+    "statement": "在肾小球滤过率、肾血流量和髓质渗透压梯度均正常但水重吸收下降时，尿液变化最可能是尿量减少，尿比重降低。",
+    "answer": false
+  },
+  {
+    "legacyId": 34,
+    "option": "D",
+    "questionId": 103404,
+    "statement": "在肾小球滤过率、肾血流量和髓质渗透压梯度均正常但水重吸收下降时，尿液变化最可能是尿量增加，尿比重升高。",
+    "answer": false
+  },
+  {
+    "legacyId": 35,
+    "option": "A",
+    "questionId": 103501,
+    "statement": "评估禁水状态下正常大鼠和小鼠尿液浓缩能力的关键指标是尿量、尿比重和血浆渗透压。",
+    "answer": false
+  },
+  {
+    "legacyId": 35,
+    "option": "B",
+    "questionId": 103502,
+    "statement": "评估禁水状态下正常大鼠和小鼠尿液浓缩能力的关键指标是尿量、肾小球滤过率和肾血流量。",
+    "answer": false
+  },
+  {
+    "legacyId": 35,
+    "option": "C",
+    "questionId": 103503,
+    "statement": "评估禁水状态下正常大鼠和小鼠尿液浓缩能力的关键指标是尿量、肾小管和集合管对水的重吸收率、髓质渗透压梯度。",
+    "answer": false
+  },
+  {
+    "legacyId": 35,
+    "option": "D",
+    "questionId": 103504,
+    "statement": "评估禁水状态下正常大鼠和小鼠尿液浓缩能力的关键指标是尿量、尿渗透压和血浆渗透压。",
+    "answer": true
+  },
+  {
+    "legacyId": 36,
+    "option": "A",
+    "questionId": 103601,
+    "statement": "人体处于寒冷环境时会出现尿量增加，主要由抗利尿激素分泌减少引起。",
+    "answer": false
+  },
+  {
+    "legacyId": 36,
+    "option": "B",
+    "questionId": 103602,
+    "statement": "人体处于寒冷环境时会出现尿量减少，主要由抗利尿激素分泌增加引起。",
+    "answer": true
+  },
+  {
+    "legacyId": 36,
+    "option": "C",
+    "questionId": 103603,
+    "statement": "人体处于寒冷环境时会出现尿量减少，主要由醛固酮分泌增加引起。",
+    "answer": false
+  },
+  {
+    "legacyId": 36,
+    "option": "D",
+    "questionId": 103604,
+    "statement": "人体处于寒冷环境时会出现尿量增加，主要由醛固酮分泌增加引起。",
+    "answer": false
+  },
+  {
+    "legacyId": 37,
+    "option": "A",
+    "questionId": 103701,
+    "statement": "光照强度增加会导致视紫红质异构化速率降低。",
+    "answer": false
+  },
+  {
+    "legacyId": 37,
+    "option": "B",
+    "questionId": 103702,
+    "statement": "缺乏维生素A会导致视紫红质异构化速率降低。",
+    "answer": true
+  },
+  {
+    "legacyId": 37,
+    "option": "C",
+    "questionId": 103703,
+    "statement": "瞳孔缩小会导致视紫红质异构化速率降低。",
+    "answer": false
+  },
+  {
+    "legacyId": 37,
+    "option": "D",
+    "questionId": 103704,
+    "statement": "视网膜温度升高会导致视紫红质异构化速率降低。",
+    "answer": false
+  },
+  {
+    "legacyId": 38,
+    "option": "A",
+    "questionId": 103801,
+    "statement": "听阈在声波频率低于4000Hz时随频率增加而降低而高于4000Hz时升高的现象最符合耳蜗基底膜的宽带特性。",
+    "answer": false
+  },
+  {
+    "legacyId": 38,
+    "option": "B",
+    "questionId": 103802,
+    "statement": "听阈在声波频率低于4000Hz时随频率增加而降低而高于4000Hz时升高的现象最符合柯蒂氏器毛细胞的频率选择性。",
+    "answer": true
+  },
+  {
+    "legacyId": 38,
+    "option": "C",
+    "questionId": 103803,
+    "statement": "听阈在声波频率低于4000Hz时随频率增加而降低而高于4000Hz时升高的现象最符合外耳道的共鸣效应。",
+    "answer": false
+  },
+  {
+    "legacyId": 38,
+    "option": "D",
+    "questionId": 103804,
+    "statement": "听阈在声波频率低于4000Hz时随频率增加而降低而高于4000Hz时升高的现象最符合听神经纤维的放电频率特性。",
+    "answer": false
+  },
+  {
+    "legacyId": 39,
+    "option": "A",
+    "questionId": 103901,
+    "statement": "头部静止，水平加速时椭圆囊耳石对毛细胞纤毛的刺激会增强。",
+    "answer": false
+  },
+  {
+    "legacyId": 39,
+    "option": "B",
+    "questionId": 103902,
+    "statement": "头部静止，垂直加速时椭圆囊耳石对毛细胞纤毛的刺激会增强。",
+    "answer": false
+  },
+  {
+    "legacyId": 39,
+    "option": "C",
+    "questionId": 103903,
+    "statement": "头部进行旋转运动时椭圆囊耳石对毛细胞纤毛的刺激会增强。",
+    "answer": true
+  },
+  {
+    "legacyId": 39,
+    "option": "D",
+    "questionId": 103904,
+    "statement": "头部进行直线减速运动时椭圆囊耳石对毛细胞纤毛的刺激会增强。",
+    "answer": false
+  },
+  {
+    "legacyId": 40,
+    "option": "A",
+    "questionId": 104001,
+    "statement": "气味分子浓度过高会使嗅觉受体介导的G蛋白—AC信号通路失活。",
+    "answer": false
+  },
+  {
+    "legacyId": 40,
+    "option": "B",
+    "questionId": 104002,
+    "statement": "温度过低会使嗅觉受体介导的G蛋白—AC信号通路失活。",
+    "answer": false
+  },
+  {
+    "legacyId": 40,
+    "option": "C",
+    "questionId": 104003,
+    "statement": "G蛋白βγ亚基持续激活会使嗅觉受体介导的G蛋白—AC信号通路失活。",
+    "answer": false
+  },
+  {
+    "legacyId": 40,
+    "option": "D",
+    "questionId": 104004,
+    "statement": "腺苷酸环化酶（AC）失活会使嗅觉受体介导的G蛋白—AC信号通路失活。",
+    "answer": true
+  },
+  {
+    "legacyId": 41,
+    "option": "A",
+    "questionId": 104101,
+    "statement": "对于10Hz与100Hz刺激下原放电频率分别为50Hz和150Hz的感觉神经元，阻断钠离子通道后两种刺激对应的放电频率组合为（0Hz，50Hz）。",
+    "answer": true
+  },
+  {
+    "legacyId": 41,
+    "option": "B",
+    "questionId": 104102,
+    "statement": "对于10Hz与100Hz刺激下原放电频率分别为50Hz和150Hz的感觉神经元，阻断钠离子通道后两种刺激对应的放电频率组合为（0Hz，100Hz）。",
+    "answer": false
+  },
+  {
+    "legacyId": 41,
+    "option": "C",
+    "questionId": 104103,
+    "statement": "对于10Hz与100Hz刺激下原放电频率分别为50Hz和150Hz的感觉神经元，阻断钠离子通道后两种刺激对应的放电频率组合为（20Hz，70Hz）。",
+    "answer": false
+  },
+  {
+    "legacyId": 41,
+    "option": "D",
+    "questionId": 104104,
+    "statement": "对于10Hz与100Hz刺激下原放电频率分别为50Hz和150Hz的感觉神经元，阻断钠离子通道后两种刺激对应的放电频率组合为（10Hz，60Hz）。",
+    "answer": false
+  },
+  {
+    "legacyId": 42,
+    "option": "A",
+    "questionId": 104201,
+    "statement": "胸部以下脊髓完全截断而脑功能正常的患者最可能无法感受到身体的触压。",
+    "answer": false
+  },
+  {
+    "legacyId": 42,
+    "option": "B",
+    "questionId": 104202,
+    "statement": "胸部以下脊髓完全截断而脑功能正常的患者最可能无法控制下肢的自主运动。",
+    "answer": true
+  },
+  {
+    "legacyId": 42,
+    "option": "C",
+    "questionId": 104203,
+    "statement": "胸部以下脊髓完全截断而脑功能正常的患者最可能无法进行呼吸和心跳。",
+    "answer": false
+  },
+  {
+    "legacyId": 42,
+    "option": "D",
+    "questionId": 104204,
+    "statement": "胸部以下脊髓完全截断而脑功能正常的患者最可能无法理解和产生语言。",
+    "answer": false
+  },
+  {
+    "legacyId": 43,
+    "option": "A",
+    "questionId": 104301,
+    "statement": "食物与铃声反复配对后铃声单独引起唾液分泌的现象称为神经递质的释放。",
+    "answer": false
+  },
+  {
+    "legacyId": 43,
+    "option": "B",
+    "questionId": 104302,
+    "statement": "食物与铃声反复配对后铃声单独引起唾液分泌的现象称为突触后电位的产生。",
+    "answer": false
+  },
+  {
+    "legacyId": 43,
+    "option": "C",
+    "questionId": 104303,
+    "statement": "食物与铃声反复配对后铃声单独引起唾液分泌的现象称为条件反射的形成。",
+    "answer": true
+  },
+  {
+    "legacyId": 43,
+    "option": "D",
+    "questionId": 104304,
+    "statement": "食物与铃声反复配对后铃声单独引起唾液分泌的现象称为神经冲动的传导。",
+    "answer": false
+  },
+  {
+    "legacyId": 44,
+    "option": "A",
+    "questionId": 104401,
+    "statement": "慢波睡眠期间暂时抑制GABA释放最可能使受试者进入快速眼动睡眠（REM）。",
+    "answer": true
+  },
+  {
+    "legacyId": 44,
+    "option": "B",
+    "questionId": 104402,
+    "statement": "慢波睡眠期间暂时抑制GABA释放最可能使受试者进入浅层睡眠。",
+    "answer": false
+  },
+  {
+    "legacyId": 44,
+    "option": "C",
+    "questionId": 104403,
+    "statement": "慢波睡眠期间暂时抑制GABA释放最可能使受试者进入清醒状态。",
+    "answer": false
+  },
+  {
+    "legacyId": 44,
+    "option": "D",
+    "questionId": 104404,
+    "statement": "慢波睡眠期间暂时抑制GABA释放最可能使受试者进入慢波睡眠，但深度较浅。",
+    "answer": false
+  },
+  {
+    "legacyId": 45,
+    "option": "A",
+    "questionId": 104501,
+    "statement": "下丘脑分泌的TRH作用于肾上腺以促进甲状腺激素分泌。",
+    "answer": false
+  },
+  {
+    "legacyId": 45,
+    "option": "B",
+    "questionId": 104502,
+    "statement": "下丘脑分泌的TRH作用于甲状旁腺以促进甲状腺激素分泌。",
+    "answer": false
+  },
+  {
+    "legacyId": 45,
+    "option": "C",
+    "questionId": 104503,
+    "statement": "下丘脑分泌的TRH作用于甲状腺以促进甲状腺激素分泌。",
+    "answer": true
+  },
+  {
+    "legacyId": 45,
+    "option": "D",
+    "questionId": 104504,
+    "statement": "下丘脑分泌的TRH作用于松果体以促进甲状腺激素分泌。",
+    "answer": false
+  },
+  {
+    "legacyId": 46,
+    "option": "A",
+    "questionId": 104601,
+    "statement": "血钙过低时促进骨钙溶出以提高血钙浓度的激素是甲状腺激素。",
+    "answer": false
+  },
+  {
+    "legacyId": 46,
+    "option": "B",
+    "questionId": 104602,
+    "statement": "血钙过低时促进骨钙溶出以提高血钙浓度的激素是降钙素。",
+    "answer": false
+  },
+  {
+    "legacyId": 46,
+    "option": "C",
+    "questionId": 104603,
+    "statement": "血钙过低时促进骨钙溶出以提高血钙浓度的激素是甲状旁腺激素。",
+    "answer": true
+  },
+  {
+    "legacyId": 46,
+    "option": "D",
+    "questionId": 104604,
+    "statement": "血钙过低时促进骨钙溶出以提高血钙浓度的激素是维生素D。",
+    "answer": false
+  },
+  {
+    "legacyId": 47,
+    "option": "A",
+    "questionId": 104701,
+    "statement": "胰岛中分泌胰高血糖素的细胞是α细胞。",
+    "answer": true
+  },
+  {
+    "legacyId": 47,
+    "option": "B",
+    "questionId": 104702,
+    "statement": "胰岛中分泌胰高血糖素的细胞是β细胞。",
+    "answer": false
+  },
+  {
+    "legacyId": 47,
+    "option": "C",
+    "questionId": 104703,
+    "statement": "胰岛中分泌胰高血糖素的细胞是δ细胞。",
+    "answer": false
+  },
+  {
+    "legacyId": 47,
+    "option": "D",
+    "questionId": 104704,
+    "statement": "胰岛中分泌胰高血糖素的细胞是ε细胞。",
+    "answer": false
+  },
+  {
+    "legacyId": 48,
+    "option": "A",
+    "questionId": 104801,
+    "statement": "肾上腺皮质分泌的主要调节水盐代谢和糖代谢的激素是肾上腺素。",
+    "answer": false
+  },
+  {
+    "legacyId": 48,
+    "option": "B",
+    "questionId": 104802,
+    "statement": "肾上腺皮质分泌的主要调节水盐代谢和糖代谢的激素是去甲肾上腺素。",
+    "answer": false
+  },
+  {
+    "legacyId": 48,
+    "option": "C",
+    "questionId": 104803,
+    "statement": "肾上腺皮质分泌的主要调节水盐代谢和糖代谢的激素是醛固酮。",
+    "answer": false
+  },
+  {
+    "legacyId": 48,
+    "option": "D",
+    "questionId": 104804,
+    "statement": "肾上腺皮质分泌的主要调节水盐代谢和糖代谢的激素是皮质醇。",
+    "answer": true
+  },
+  {
+    "legacyId": 49,
+    "option": "A",
+    "questionId": 104901,
+    "statement": "精子产生和成熟过程中的精子变形阶段发生于睾丸曲细精管内。",
+    "answer": false
+  },
+  {
+    "legacyId": 49,
+    "option": "B",
+    "questionId": 104902,
+    "statement": "精子产生和成熟过程中的精子形成阶段发生于睾丸曲细精管内。",
+    "answer": true
+  },
+  {
+    "legacyId": 49,
+    "option": "C",
+    "questionId": 104903,
+    "statement": "精子产生和成熟过程中的精子成熟阶段发生于睾丸曲细精管内。",
+    "answer": false
+  },
+  {
+    "legacyId": 49,
+    "option": "D",
+    "questionId": 104904,
+    "statement": "精子产生和成熟过程中的精子释放阶段发生于睾丸曲细精管内。",
+    "answer": false
+  },
+  {
+    "legacyId": 50,
+    "option": "A",
+    "questionId": 105001,
+    "statement": "女性排卵后形成的黄体主要功能是产生卵子。",
+    "answer": false
+  },
+  {
+    "legacyId": 50,
+    "option": "B",
+    "questionId": 105002,
+    "statement": "女性排卵后形成的黄体主要功能是分泌雌激素和孕激素。",
+    "answer": true
+  },
+  {
+    "legacyId": 50,
+    "option": "C",
+    "questionId": 105003,
+    "statement": "女性排卵后形成的黄体主要功能是吸收精子和卵子。",
+    "answer": false
+  },
+  {
+    "legacyId": 50,
+    "option": "D",
+    "questionId": 105004,
+    "statement": "女性排卵后形成的黄体主要功能是促进子宫内膜增生。",
+    "answer": false
+  },
+  {
+    "legacyId": 51,
+    "option": "A",
+    "questionId": 105101,
+    "statement": "男性性兴奋时导致阴茎勃起的直接原因是雄激素水平升高。",
+    "answer": false
+  },
+  {
+    "legacyId": 51,
+    "option": "B",
+    "questionId": 105102,
+    "statement": "男性性兴奋时导致阴茎勃起的直接原因是血液流入阴茎海绵体并维持。",
+    "answer": true
+  },
+  {
+    "legacyId": 51,
+    "option": "C",
+    "questionId": 105103,
+    "statement": "男性性兴奋时导致阴茎勃起的直接原因是神经末梢释放去甲肾上腺素。",
+    "answer": false
+  },
+  {
+    "legacyId": 51,
+    "option": "D",
+    "questionId": 105104,
+    "statement": "男性性兴奋时导致阴茎勃起的直接原因是阴囊皮肤温度升高。",
+    "answer": false
+  },
+  {
+    "legacyId": 52,
+    "option": "A",
+    "questionId": 105201,
+    "statement": "人体生长发育中主要促进生长板软骨细胞增殖和骨化的激素是生长激素。",
+    "answer": true
+  },
+  {
+    "legacyId": 52,
+    "option": "B",
+    "questionId": 105202,
+    "statement": "人体生长发育中主要促进生长板软骨细胞增殖和骨化的激素是甲状腺激素。",
+    "answer": false
+  },
+  {
+    "legacyId": 52,
+    "option": "C",
+    "questionId": 105203,
+    "statement": "人体生长发育中主要促进生长板软骨细胞增殖和骨化的激素是性激素。",
+    "answer": false
+  },
+  {
+    "legacyId": 52,
+    "option": "D",
+    "questionId": 105204,
+    "statement": "人体生长发育中主要促进生长板软骨细胞增殖和骨化的激素是胰岛素。",
+    "answer": false
+  },
+  {
+    "legacyId": 53,
+    "option": "A",
+    "questionId": 105301,
+    "statement": "老年人体内的肌肉量减少会导致基础代谢率下降。",
+    "answer": true
+  },
+  {
+    "legacyId": 53,
+    "option": "B",
+    "questionId": 105302,
+    "statement": "老年人体内的脂肪量增加会导致基础代谢率下降。",
+    "answer": false
+  },
+  {
+    "legacyId": 53,
+    "option": "C",
+    "questionId": 105303,
+    "statement": "老年人体内的甲状腺激素水平降低会导致基础代谢率下降。",
+    "answer": false
+  },
+  {
+    "legacyId": 53,
+    "option": "D",
+    "questionId": 105304,
+    "statement": "老年人体内的交感神经兴奋性增强会导致基础代谢率下降。",
+    "answer": false
+  },
+  {
+    "legacyId": 54,
+    "option": "A",
+    "questionId": 105401,
+    "statement": "长期补充以延缓实验小鼠衰老的特定维生素最可能是维生素A。",
+    "answer": false
+  },
+  {
+    "legacyId": 54,
+    "option": "B",
+    "questionId": 105402,
+    "statement": "长期补充以延缓实验小鼠衰老的特定维生素最可能是维生素C。",
+    "answer": false
+  },
+  {
+    "legacyId": 54,
+    "option": "C",
+    "questionId": 105403,
+    "statement": "长期补充以延缓实验小鼠衰老的特定维生素最可能是维生素E。",
+    "answer": true
+  },
+  {
+    "legacyId": 54,
+    "option": "D",
+    "questionId": 105404,
+    "statement": "长期补充以延缓实验小鼠衰老的特定维生素最可能是维生素D。",
+    "answer": false
+  },
+  {
+    "legacyId": 55,
+    "option": "A",
+    "questionId": 105501,
+    "statement": "线粒体有氧呼吸过程中[H]的正确转移途径是葡萄糖→线粒体基质。",
+    "answer": false
+  },
+  {
+    "legacyId": 55,
+    "option": "B",
+    "questionId": 105502,
+    "statement": "线粒体有氧呼吸过程中[H]的正确转移途径是葡萄糖→线粒体内膜。",
+    "answer": false
+  },
+  {
+    "legacyId": 55,
+    "option": "C",
+    "questionId": 105503,
+    "statement": "线粒体有氧呼吸过程中[H]的正确转移途径是丙酮酸→线粒体内膜。",
+    "answer": true
+  },
+  {
+    "legacyId": 55,
+    "option": "D",
+    "questionId": 105504,
+    "statement": "线粒体有氧呼吸过程中[H]的正确转移途径是丙酮酸→线粒体基质。",
+    "answer": false
+  },
+  {
+    "legacyId": 56,
+    "option": "A",
+    "questionId": 105601,
+    "statement": "有效滤过压的形成主要涉及肾小球毛细血管血压与血浆胶体渗透压的差值，以及肾小囊内压的对抗作用。",
+    "answer": true
+  },
+  {
+    "legacyId": 56,
+    "option": "B",
+    "questionId": 105602,
+    "statement": "有效滤过压的形成主要涉及肾小球毛细血管血压与肾小囊内压的差值，以及血浆胶体渗透压的对抗作用。",
+    "answer": false
+  },
+  {
+    "legacyId": 56,
+    "option": "C",
+    "questionId": 105603,
+    "statement": "有效滤过压的形成主要涉及肾小球毛细血管血压、血浆胶体渗透压和肾小囊内压三者之间的代数和。",
+    "answer": false
+  },
+  {
+    "legacyId": 56,
+    "option": "D",
+    "questionId": 105604,
+    "statement": "有效滤过压的形成主要涉及肾小球毛细血管血压与血浆胶体渗透压的乘积，减去肾小囊内压的影响。",
+    "answer": false
+  },
+  {
+    "legacyId": 57,
+    "option": "A",
+    "questionId": 105701,
+    "statement": "原核细胞的遗传物质以染色质形式散布在细胞质中，而真核细胞的遗传物质则集中在以核膜为界限的细胞核内。",
+    "answer": true
+  },
+  {
+    "legacyId": 57,
+    "option": "B",
+    "questionId": 105702,
+    "statement": "原核细胞通过核区（类核体）直接控制细胞活动，而真核细胞通过细胞核内的染色质和细胞质中的核糖体协同调控。",
+    "answer": false
+  },
+  {
+    "legacyId": 57,
+    "option": "C",
+    "questionId": 105703,
+    "statement": "原核细胞的遗传物质集中于核区且缺乏组蛋白包装，而真核细胞的遗传物质以染色质形式存在并依赖组蛋白进行结构组织。",
+    "answer": false
+  },
+  {
+    "legacyId": 57,
+    "option": "D",
+    "questionId": 105704,
+    "statement": "原核细胞和真核细胞均以染色质形式组织遗传物质，但原核细胞缺乏核膜将其与细胞质分离。",
+    "answer": false
+  },
+  {
+    "legacyId": 58,
+    "option": "A",
+    "questionId": 105801,
+    "statement": "突触前易化仅指神经元B释放某种递质（如5-羟色胺），使末梢A内cAMP水平升高，导致动作电位的复极化过程延缓。",
+    "answer": false
+  },
+  {
+    "legacyId": 58,
+    "option": "B",
+    "questionId": 105802,
+    "statement": "突触前易化是指由于突触前变化，如参与兴奋的突触前末梢数目增加等，其所引起的突触效能增强。",
+    "answer": true
+  },
+  {
+    "legacyId": 58,
+    "option": "C",
+    "questionId": 105803,
+    "statement": "突触前易化是指由于突触前变化，如单个突触前末梢的兴奋频率增加等，其所引起的突触效能增强。",
+    "answer": false
+  },
+  {
+    "legacyId": 58,
+    "option": "D",
+    "questionId": 105804,
+    "statement": "突触前易化是指由于突触前变化，如每次兴奋释放的递质量增加等，其所引起的突触效能增强。",
+    "answer": false
+  },
+  {
+    "legacyId": 59,
+    "option": "A",
+    "questionId": 105901,
+    "statement": "神经纤维某点受到足够强度刺激后产生的动作电位以衰减式传播，电位幅度随距离增加而减小。",
+    "answer": false
+  },
+  {
+    "legacyId": 59,
+    "option": "B",
+    "questionId": 105902,
+    "statement": "神经纤维某点受到足够强度刺激后产生的动作电位以衰减式传播，电位幅度保持不变但传播速度随距离增加而减慢。",
+    "answer": false
+  },
+  {
+    "legacyId": 59,
+    "option": "C",
+    "questionId": 105903,
+    "statement": "神经纤维某点受到足够强度刺激后产生的动作电位以不衰减式传播，电位幅度和波形在传播过程中保持不变。",
+    "answer": true
+  },
+  {
+    "legacyId": 59,
+    "option": "D",
+    "questionId": 105904,
+    "statement": "神经纤维某点受到足够强度刺激后产生的动作电位以不衰减式传播，但电位波形的形状会随距离增加而发生改变。",
+    "answer": false
+  },
+  {
+    "legacyId": 60,
+    "option": "A",
+    "questionId": 106001,
+    "statement": "根据超速驱动阻抑原理，暂时中断人工起搏以避免心搏骤停的操作应是突然终止起搏器工作，让患者自身心律自动恢复。",
+    "answer": false
+  },
+  {
+    "legacyId": 60,
+    "option": "B",
+    "questionId": 106002,
+    "statement": "根据超速驱动阻抑原理，暂时中断人工起搏以避免心搏骤停的操作应是逐渐降低起搏器频率，待患者自身心律恢复后再终止。",
+    "answer": true
+  },
+  {
+    "legacyId": 60,
+    "option": "C",
+    "questionId": 106003,
+    "statement": "根据超速驱动阻抑原理，暂时中断人工起搏以避免心搏骤停的操作应是先提高起搏器频率至超速驱动状态，再逐渐降低。",
+    "answer": false
+  },
+  {
+    "legacyId": 60,
+    "option": "D",
+    "questionId": 106004,
+    "statement": "根据超速驱动阻抑原理，暂时中断人工起搏以避免心搏骤停的操作应是暂停起搏器工作一段时间后，再恢复原频率起搏。",
+    "answer": false
+  },
+  {
+    "legacyId": 61,
+    "option": "A",
+    "questionId": 106101,
+    "statement": "细胞壁的主要成分有纤维素、半纤维素、果胶以及木质素等。",
+    "answer": true
+  },
+  {
+    "legacyId": 61,
+    "option": "B",
+    "questionId": 106102,
+    "statement": "纤维素是在质膜上由纤维素合成酶合成。",
+    "answer": true
+  },
+  {
+    "legacyId": 61,
+    "option": "C",
+    "questionId": 106103,
+    "statement": "半纤维素和果胶在高尔基体上合成。",
+    "answer": true
+  },
+  {
+    "legacyId": 61,
+    "option": "D",
+    "questionId": 106104,
+    "statement": "在制备植物原生质体时需要用到纤维素酶裂解细胞壁,因为纤维素在细胞壁中的含量最高。",
+    "answer": true
+  },
+  {
+    "legacyId": 62,
+    "option": "A",
+    "questionId": 106201,
+    "statement": "髓袢升支粗段通过Na⁺、K⁺、2Cl⁻共转运将NaCl主动转运至肾髓质间质，而水由于管壁对水通透性低而无法同步进入，从而建立髓质高渗环境。",
+    "answer": true
+  },
+  {
+    "legacyId": 62,
+    "option": "B",
+    "questionId": 106202,
+    "statement": "髓袢降支细段对水具有高通透性，水在渗透梯度作用下从管腔液进入高渗髓质间质，导致管腔液逐渐浓缩。",
+    "answer": true
+  },
+  {
+    "legacyId": 62,
+    "option": "C",
+    "questionId": 106203,
+    "statement": "髓袢升支粗段和降支细段共同构成了顺流倍增机制，通过协同作用维持髓质渗透梯度的建立。",
+    "answer": false
+  },
+  {
+    "legacyId": 62,
+    "option": "D",
+    "questionId": 106204,
+    "statement": "集合管在抗利尿激素（ADH）作用下增加水通透性，使髓质渗透梯度驱动管腔液中的水被重吸收，形成浓缩尿液。",
+    "answer": true
+  },
+  {
+    "legacyId": 63,
+    "option": "A",
+    "questionId": 106301,
+    "statement": "交感神经和副交感神经通过兴奋唾液腺的相同神经元，共同促进大量稀薄唾液的分泌。",
+    "answer": false
+  },
+  {
+    "legacyId": 63,
+    "option": "B",
+    "questionId": 106302,
+    "statement": "交感神经和副交感神经通过兴奋唾液腺的不同神经元，共同促进少量黏稠唾液的分泌。",
+    "answer": false
+  },
+  {
+    "legacyId": 63,
+    "option": "C",
+    "questionId": 106303,
+    "statement": "交感神经和副交感神经通过协同作用，共同促进大量稀薄唾液的分泌，且其效应机制涉及不同神经元类型。",
+    "answer": true
+  },
+  {
+    "legacyId": 63,
+    "option": "D",
+    "questionId": 106304,
+    "statement": "交感神经和副交感神经通过交互抑制机制，共同调节唾液腺分泌，其中交感神经促进少量黏稠唾液分泌，副交感神经促进大量稀薄唾液分泌，且其效应依赖于相同神经元。",
+    "answer": false
+  },
+  {
+    "legacyId": 64,
+    "option": "A",
+    "questionId": 106401,
+    "statement": "剧烈运动导致CO₂产生增加时，CO₂升高可通过血脑屏障直接刺激延髓呼吸中枢。",
+    "answer": false
+  },
+  {
+    "legacyId": 64,
+    "option": "B",
+    "questionId": 106402,
+    "statement": "剧烈运动导致CO₂产生增加时，CO₂增加导致脑脊液H⁺浓度升高,可刺激中枢化学感受器。",
+    "answer": true
+  },
+  {
+    "legacyId": 64,
+    "option": "C",
+    "questionId": 106403,
+    "statement": "剧烈运动导致CO₂产生增加时，外周化学感受器对动脉血CO₂变化完全不敏感。",
+    "answer": false
+  },
+  {
+    "legacyId": 64,
+    "option": "D",
+    "questionId": 106404,
+    "statement": "剧烈运动导致CO₂产生增加时，呼吸加深、加快有助于增加CO₂排出,从而使血液pH趋于恢复。",
+    "answer": true
+  },
+  {
+    "legacyId": 65,
+    "option": "A",
+    "questionId": 106501,
+    "statement": "急性失血导致动脉血压下降并触发压力感受性反射时，颈动脉窦压力感受器受到的牵张减弱。",
+    "answer": true
+  },
+  {
+    "legacyId": 65,
+    "option": "B",
+    "questionId": 106502,
+    "statement": "急性失血导致动脉血压下降并触发压力感受性反射时，延髓心血管中枢使交感神经活动增强。",
+    "answer": true
+  },
+  {
+    "legacyId": 65,
+    "option": "C",
+    "questionId": 106503,
+    "statement": "急性失血导致动脉血压下降并触发压力感受性反射时，心率降低,以减少心肌耗氧量。",
+    "answer": false
+  },
+  {
+    "legacyId": 65,
+    "option": "D",
+    "questionId": 106504,
+    "statement": "急性失血导致动脉血压下降并触发压力感受性反射时，静脉收缩增强,有利于增加静脉回心血量。",
+    "answer": true
+  },
+  {
+    "legacyId": 66,
+    "option": "A",
+    "questionId": 106601,
+    "statement": "化学突触中神经递质通常由突触前膜释放。",
+    "answer": true
+  },
+  {
+    "legacyId": 66,
+    "option": "B",
+    "questionId": 106602,
+    "statement": "突触后膜产生的兴奋性突触后电位一定能够引起动作电位。",
+    "answer": false
+  },
+  {
+    "legacyId": 66,
+    "option": "C",
+    "questionId": 106603,
+    "statement": "突触延搁主要与神经递质释放、扩散及受体作用等过程有关。",
+    "answer": true
+  },
+  {
+    "legacyId": 66,
+    "option": "D",
+    "questionId": 106604,
+    "statement": "同一种神经递质作用于不同受体时,产生的生理效应可以不同。",
+    "answer": true
+  },
+  {
+    "legacyId": 67,
+    "option": "A",
+    "questionId": 106701,
+    "statement": "进食高糖食物后血糖升高时，胰岛β细胞可感受血糖升高并增加胰岛素分泌。",
+    "answer": true
+  },
+  {
+    "legacyId": 67,
+    "option": "B",
+    "questionId": 106702,
+    "statement": "进食高糖食物后血糖升高时，胰岛素可促进骨骼肌和脂肪组织摄取葡萄糖。",
+    "answer": true
+  },
+  {
+    "legacyId": 67,
+    "option": "C",
+    "questionId": 106703,
+    "statement": "进食高糖食物后血糖升高时，胰岛素促进肝糖原分解,使血糖进一步升高。",
+    "answer": false
+  },
+  {
+    "legacyId": 67,
+    "option": "D",
+    "questionId": 106704,
+    "statement": "进食高糖食物后血糖升高时，胰岛素总体上具有降低血糖浓度的作用。",
+    "answer": true
+  },
+  {
+    "legacyId": 68,
+    "option": "A",
+    "questionId": 106801,
+    "statement": "平静呼吸者屏气并随时间延长血液CO₂升高时，动脉血CO₂分压逐渐升高。",
+    "answer": true
+  },
+  {
+    "legacyId": 68,
+    "option": "B",
+    "questionId": 106802,
+    "statement": "平静呼吸者屏气并随时间延长血液CO₂升高时，脑脊液H⁺浓度升高,可增强呼吸中枢活动。",
+    "answer": true
+  },
+  {
+    "legacyId": 68,
+    "option": "C",
+    "questionId": 106803,
+    "statement": "平静呼吸者屏气并随时间延长血液CO₂升高时，呼吸驱动力逐渐增强,因此屏气会越来越容易维持。",
+    "answer": false
+  },
+  {
+    "legacyId": 68,
+    "option": "D",
+    "questionId": 106804,
+    "statement": "平静呼吸者屏气并随时间延长血液CO₂升高时，当呼吸驱动力达到一定程度后,强烈的呼吸冲动可迫使其恢复呼吸。",
+    "answer": true
+  },
+  {
+    "legacyId": 69,
+    "option": "A",
+    "questionId": 106901,
+    "statement": "LTP的诱导需要突触后膜去极化解除NMDA受体上的镁离子阻断，并触发CaMKII磷酸化AMPA受体，而LTD通过内吞AMPA受体来削弱突触连接。",
+    "answer": true
+  },
+  {
+    "legacyId": 69,
+    "option": "B",
+    "questionId": 106902,
+    "statement": "高频率神经冲动刺激倾向于引发LTP，因为其导致的钙离子浓度升高会激活CREB和BDNF等参与晚期LTP形成的转录调控因子。",
+    "answer": true
+  },
+  {
+    "legacyId": 69,
+    "option": "C",
+    "questionId": 106903,
+    "statement": "LTD的形成依赖于低频率刺激产生的适度钙离子内流，该钙离子浓度足以激活特定信号通路但不足以触发LTP所需的下游分子事件。",
+    "answer": true
+  },
+  {
+    "legacyId": 69,
+    "option": "D",
+    "questionId": 106904,
+    "statement": "突触后钙离子浓度的精确调控是LTP与LTD动态平衡的关键，但CREB主要参与LTP的维持而非LTD，BDNF则对两者均有双向调节作用。",
+    "answer": false
+  },
+  {
+    "legacyId": 70,
+    "option": "A",
+    "questionId": 107001,
+    "statement": "A型血和B型血的抗原都是由H抗原直接转化而来。",
+    "answer": false
+  },
+  {
+    "legacyId": 70,
+    "option": "B",
+    "questionId": 107002,
+    "statement": "A型血的抗原由H抗原在A基因控制下，通过A酶将N-乙酰半乳糖胺连接到H物质上形成。",
+    "answer": true
+  },
+  {
+    "legacyId": 70,
+    "option": "C",
+    "questionId": 107003,
+    "statement": "B型血的抗原由H抗原在B基因控制下，通过B酶将半乳糖基连接到H物质上形成。",
+    "answer": false
+  },
+  {
+    "legacyId": 70,
+    "option": "D",
+    "questionId": 107004,
+    "statement": "O型血由于缺乏H抗原，因此其红细胞上没有ABH任何一种抗原。",
+    "answer": false
+  },
+  {
+    "legacyId": 71,
+    "option": "A",
+    "questionId": 107101,
+    "statement": "血小板通过释放5-HT和TXA2等物质直接激活凝血因子X，启动内源性凝血途径。",
+    "answer": false
+  },
+  {
+    "legacyId": 71,
+    "option": "B",
+    "questionId": 107102,
+    "statement": "血小板在生理性止血过程中，通过GPⅡb/Ⅲa受体与纤维蛋白原结合，形成止血栓。",
+    "answer": true
+  },
+  {
+    "legacyId": 71,
+    "option": "C",
+    "questionId": 107103,
+    "statement": "血小板内cAMP浓度升高会促进其聚集，从而加速血栓的形成。",
+    "answer": false
+  },
+  {
+    "legacyId": 71,
+    "option": "D",
+    "questionId": 107104,
+    "statement": "血小板在血液中的寿命为2-3天，主要在脾脏被吞噬破坏，完成其止血功能。",
+    "answer": false
+  }
+]

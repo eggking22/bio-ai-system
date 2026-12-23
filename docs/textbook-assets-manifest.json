@@ -1,0 +1,77 @@
+{
+  "source": "D:/openclaw/workspace-agent-2/bio-ai-system2.0/bio-ai-system/data/textbook",
+  "destination": "D:/桌面/生物竞赛ai教辅系统/bio-ai-system/data/textbook",
+  "copiedAtUtc": "2026-12-23T06:04:53.5456732Z",
+  "files": [
+    {
+      "path": "chunks\\physiology\\chunks.jsonl",
+      "bytes": 2082560,
+      "sha256": "F9CF58421626F3D3F9830980C52BBE967840CB9B6196189A71D0F396ACA0C520"
+    },
+    {
+      "path": "index\\physiology\\embeddings.ids.json",
+      "bytes": 40200,
+      "sha256": "A1D203642A880D1FE4DE4421F81166FCC0FE9C5E8DD07E623E8BFC5CDD6EF533"
+    },
+    {
+      "path": "index\\physiology\\embeddings.npy",
+      "bytes": 8233088,
+      "sha256": "D8627011D40568A8F8B815FD6559C5C31601C0D8AD0E0E2FB4B42A48581E455A"
+    },
+    {
+      "path": "index\\physiology\\manifest.json",
+      "bytes": 276,
+      "sha256": "3A05759804CEA440FF98A142C7FC1CE3A4167F8313C5CC3388AC4229821DA724"
+    },
+    {
+      "path": "index\\physiology\\records.jsonl",
+      "bytes": 4250030,
+      "sha256": "435EFFF404B2B674A6295656BEF862C20558A602BA8C3DBAFAA6F1DAF0CAD65C"
+    },
+    {
+      "path": "raw\\physiology\\cleaner.debug.json",
+      "bytes": 4889,
+      "sha256": "0FDA27A550BE93AF50F18FEA9CC30A7E3C7FA9DEF14B57967F2F8455FD1BCBFB"
+    },
+    {
+      "path": "raw\\physiology\\fonts.json",
+      "bytes": 2193,
+      "sha256": "8AE556783F037A27096C026A2CA1B3E5A03C3EBB2B01A5C6CE385C0F24629D0A"
+    },
+    {
+      "path": "raw\\physiology\\lines.clean.json",
+      "bytes": 17960975,
+      "sha256": "4B9A6C6EF61E880545579C9DDB047E67BF4440A979AB78BAE2CB959E9F5B806D"
+    },
+    {
+      "path": "raw\\physiology\\lines.json",
+      "bytes": 18310372,
+      "sha256": "FF5728B97226B767F5A1E5A858728068E122862F9D70426F0D1679CAD9A99037"
+    },
+    {
+      "path": "raw\\physiology\\meta.json",
+      "bytes": 66,
+      "sha256": "0862CEB05C5DBEFF16A36B841089447747592F73A729CB4F86E67D12F48C0870"
+    },
+    {
+      "path": "raw\\physiology\\toc.json",
+      "bytes": 30728,
+      "sha256": "F7483690C8084E87FAB239905DB3292A9F0C1720548ACA551A3BF032AB075F1C"
+    },
+    {
+      "path": "structure\\physiology\\document.json",
+      "bytes": 7000601,
+      "sha256": "8AD4D194B7B310DE38877F9C134E125CA7868592B0539F3D6E90D1C4B794F1F4"
+    },
+    {
+      "path": "structure\\physiology\\headings.debug.json",
+      "bytes": 1562652,
+      "sha256": "777903E78BD05BB16AB3CC20769C48761E23AEEA1518DA034BAEFDC13BCB1D81"
+    },
+    {
+      "path": "structure\\physiology\\stats.json",
+      "bytes": 403,
+      "sha256": "A13190FBC89CFB933B9E7B890383A2FD995C633B3F8AA7BCC2F09B5FA5993E85"
+    }
+  ]
+}

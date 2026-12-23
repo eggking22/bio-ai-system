@@ -1,0 +1,4466 @@
+[
+  {
+    "questionId": {
+      "value": 100101
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100102
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100103
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100104
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100202
+    },
+    "nodeId": {
+      "value": "physiology-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100203
+    },
+    "nodeId": {
+      "value": "physiology-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100204
+    },
+    "nodeId": {
+      "value": "physiology-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100205
+    },
+    "nodeId": {
+      "value": "physiology-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100301
+    },
+    "nodeId": {
+      "value": "plantphys-17-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100301
+    },
+    "nodeId": {
+      "value": "plantphys-17-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100301
+    },
+    "nodeId": {
+      "value": "plantphys-25-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100301
+    },
+    "nodeId": {
+      "value": "biochem-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100301
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100302
+    },
+    "nodeId": {
+      "value": "plantphys-17-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100302
+    },
+    "nodeId": {
+      "value": "plantphys-17-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100302
+    },
+    "nodeId": {
+      "value": "plantphys-25-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100302
+    },
+    "nodeId": {
+      "value": "biochem-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100302
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100303
+    },
+    "nodeId": {
+      "value": "plantphys-17-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100303
+    },
+    "nodeId": {
+      "value": "plantphys-17-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100303
+    },
+    "nodeId": {
+      "value": "plantphys-25-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100303
+    },
+    "nodeId": {
+      "value": "biochem-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100303
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100304
+    },
+    "nodeId": {
+      "value": "plantphys-17-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100304
+    },
+    "nodeId": {
+      "value": "plantphys-17-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100304
+    },
+    "nodeId": {
+      "value": "plantphys-25-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100304
+    },
+    "nodeId": {
+      "value": "biochem-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100304
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100401
+    },
+    "nodeId": {
+      "value": "cellbio-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100402
+    },
+    "nodeId": {
+      "value": "cellbio-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100403
+    },
+    "nodeId": {
+      "value": "cellbio-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100404
+    },
+    "nodeId": {
+      "value": "cellbio-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100501
+    },
+    "nodeId": {
+      "value": "physiology-01-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100502
+    },
+    "nodeId": {
+      "value": "physiology-01-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100503
+    },
+    "nodeId": {
+      "value": "physiology-01-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100504
+    },
+    "nodeId": {
+      "value": "physiology-01-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100601
+    },
+    "nodeId": {
+      "value": "physiology-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100601
+    },
+    "nodeId": {
+      "value": "physiology-01-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100601
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100602
+    },
+    "nodeId": {
+      "value": "physiology-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100602
+    },
+    "nodeId": {
+      "value": "physiology-01-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100602
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100603
+    },
+    "nodeId": {
+      "value": "physiology-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100603
+    },
+    "nodeId": {
+      "value": "physiology-01-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100603
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100604
+    },
+    "nodeId": {
+      "value": "physiology-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100604
+    },
+    "nodeId": {
+      "value": "physiology-01-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100604
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100701
+    },
+    "nodeId": {
+      "value": "physiology-01-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100702
+    },
+    "nodeId": {
+      "value": "physiology-01-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100703
+    },
+    "nodeId": {
+      "value": "physiology-01-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100704
+    },
+    "nodeId": {
+      "value": "physiology-01-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100801
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100801
+    },
+    "nodeId": {
+      "value": "physiology-04-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100801
+    },
+    "nodeId": {
+      "value": "physiology-04-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100801
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100802
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100802
+    },
+    "nodeId": {
+      "value": "physiology-04-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100802
+    },
+    "nodeId": {
+      "value": "physiology-04-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100802
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100803
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100803
+    },
+    "nodeId": {
+      "value": "physiology-04-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100803
+    },
+    "nodeId": {
+      "value": "physiology-04-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100803
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100804
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100804
+    },
+    "nodeId": {
+      "value": "physiology-04-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100804
+    },
+    "nodeId": {
+      "value": "physiology-04-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100804
+    },
+    "nodeId": {
+      "value": "physiology-04-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100901
+    },
+    "nodeId": {
+      "value": "micro-04-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100901
+    },
+    "nodeId": {
+      "value": "micro-04-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100902
+    },
+    "nodeId": {
+      "value": "micro-04-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100902
+    },
+    "nodeId": {
+      "value": "micro-04-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100903
+    },
+    "nodeId": {
+      "value": "micro-04-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100903
+    },
+    "nodeId": {
+      "value": "micro-04-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100904
+    },
+    "nodeId": {
+      "value": "micro-04-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 100904
+    },
+    "nodeId": {
+      "value": "micro-04-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101001
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101001
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101002
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101002
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101003
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101003
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101004
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101004
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101101
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101102
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101103
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101104
+    },
+    "nodeId": {
+      "value": "cellbio-08-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101201
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101201
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101201
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101201
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101202
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101202
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101202
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101202
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101203
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101203
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101203
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101203
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101204
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101204
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101204
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101204
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101301
+    },
+    "nodeId": {
+      "value": "micro-09-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101302
+    },
+    "nodeId": {
+      "value": "micro-09-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101303
+    },
+    "nodeId": {
+      "value": "micro-09-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101304
+    },
+    "nodeId": {
+      "value": "micro-09-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101401
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101401
+    },
+    "nodeId": {
+      "value": "physiology-03-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101401
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101402
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101402
+    },
+    "nodeId": {
+      "value": "physiology-03-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101402
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101403
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101403
+    },
+    "nodeId": {
+      "value": "physiology-03-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101403
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101404
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101404
+    },
+    "nodeId": {
+      "value": "physiology-03-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101404
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101501
+    },
+    "nodeId": {
+      "value": "micro-09-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101502
+    },
+    "nodeId": {
+      "value": "micro-09-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101503
+    },
+    "nodeId": {
+      "value": "micro-09-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101504
+    },
+    "nodeId": {
+      "value": "micro-09-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101601
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101602
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101603
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101604
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101701
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101701
+    },
+    "nodeId": {
+      "value": "physiology-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101702
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101702
+    },
+    "nodeId": {
+      "value": "physiology-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101703
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101703
+    },
+    "nodeId": {
+      "value": "physiology-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101704
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101704
+    },
+    "nodeId": {
+      "value": "physiology-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101801
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101801
+    },
+    "nodeId": {
+      "value": "companat-12-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101802
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101802
+    },
+    "nodeId": {
+      "value": "companat-12-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101803
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101803
+    },
+    "nodeId": {
+      "value": "companat-12-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101804
+    },
+    "nodeId": {
+      "value": "companat-12-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101804
+    },
+    "nodeId": {
+      "value": "companat-12-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101901
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101901
+    },
+    "nodeId": {
+      "value": "physiology-11-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101902
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101902
+    },
+    "nodeId": {
+      "value": "physiology-11-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101903
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101903
+    },
+    "nodeId": {
+      "value": "physiology-11-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101904
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 101904
+    },
+    "nodeId": {
+      "value": "physiology-11-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102001
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102002
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102003
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102004
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102101
+    },
+    "nodeId": {
+      "value": "physiology-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102102
+    },
+    "nodeId": {
+      "value": "physiology-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102103
+    },
+    "nodeId": {
+      "value": "physiology-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102104
+    },
+    "nodeId": {
+      "value": "physiology-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102201
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102202
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102203
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102204
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102301
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102302
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102303
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102304
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102401
+    },
+    "nodeId": {
+      "value": "physiology-05-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102402
+    },
+    "nodeId": {
+      "value": "physiology-05-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102403
+    },
+    "nodeId": {
+      "value": "physiology-05-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102404
+    },
+    "nodeId": {
+      "value": "physiology-05-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102501
+    },
+    "nodeId": {
+      "value": "physiology-06-08"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102501
+    },
+    "nodeId": {
+      "value": "cellbio-16-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102501
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102502
+    },
+    "nodeId": {
+      "value": "physiology-06-08"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102502
+    },
+    "nodeId": {
+      "value": "cellbio-16-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102502
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102503
+    },
+    "nodeId": {
+      "value": "physiology-06-08"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102503
+    },
+    "nodeId": {
+      "value": "cellbio-16-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102503
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102504
+    },
+    "nodeId": {
+      "value": "physiology-06-08"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102504
+    },
+    "nodeId": {
+      "value": "cellbio-16-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102504
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102601
+    },
+    "nodeId": {
+      "value": "biochem-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102601
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102602
+    },
+    "nodeId": {
+      "value": "biochem-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102602
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102603
+    },
+    "nodeId": {
+      "value": "biochem-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102603
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102604
+    },
+    "nodeId": {
+      "value": "biochem-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102604
+    },
+    "nodeId": {
+      "value": "biochem-02-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102701
+    },
+    "nodeId": {
+      "value": "physiology-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102701
+    },
+    "nodeId": {
+      "value": "micro-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102702
+    },
+    "nodeId": {
+      "value": "physiology-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102702
+    },
+    "nodeId": {
+      "value": "micro-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102703
+    },
+    "nodeId": {
+      "value": "physiology-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102703
+    },
+    "nodeId": {
+      "value": "micro-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102704
+    },
+    "nodeId": {
+      "value": "physiology-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102704
+    },
+    "nodeId": {
+      "value": "micro-05-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102801
+    },
+    "nodeId": {
+      "value": "plantphys-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102801
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102802
+    },
+    "nodeId": {
+      "value": "plantphys-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102802
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102803
+    },
+    "nodeId": {
+      "value": "plantphys-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102803
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102804
+    },
+    "nodeId": {
+      "value": "plantphys-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102804
+    },
+    "nodeId": {
+      "value": "cellbio-03-02-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 102901
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 102902
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 102903
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 102904
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 103001
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 103002
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 103003
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 103004
+    },
+    "nodeId": {
+      "value": "physiology-07"
+    },
+    "confidence": "low"
+  },
+  {
+    "questionId": {
+      "value": 103101
+    },
+    "nodeId": {
+      "value": "biochem-09-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103101
+    },
+    "nodeId": {
+      "value": "biochem-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103102
+    },
+    "nodeId": {
+      "value": "biochem-09-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103102
+    },
+    "nodeId": {
+      "value": "biochem-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103103
+    },
+    "nodeId": {
+      "value": "biochem-09-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103103
+    },
+    "nodeId": {
+      "value": "biochem-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103104
+    },
+    "nodeId": {
+      "value": "biochem-09-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103104
+    },
+    "nodeId": {
+      "value": "biochem-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103201
+    },
+    "nodeId": {
+      "value": "cellbio-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103201
+    },
+    "nodeId": {
+      "value": "cellbio-13-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103202
+    },
+    "nodeId": {
+      "value": "cellbio-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103202
+    },
+    "nodeId": {
+      "value": "cellbio-13-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103203
+    },
+    "nodeId": {
+      "value": "cellbio-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103203
+    },
+    "nodeId": {
+      "value": "cellbio-13-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103204
+    },
+    "nodeId": {
+      "value": "cellbio-07-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103204
+    },
+    "nodeId": {
+      "value": "cellbio-13-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103301
+    },
+    "nodeId": {
+      "value": "physiology-08-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103302
+    },
+    "nodeId": {
+      "value": "physiology-08-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103303
+    },
+    "nodeId": {
+      "value": "physiology-08-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103304
+    },
+    "nodeId": {
+      "value": "physiology-08-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103401
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103401
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103402
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103402
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103403
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103403
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103404
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103404
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103501
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103501
+    },
+    "nodeId": {
+      "value": "micro-06-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103502
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103502
+    },
+    "nodeId": {
+      "value": "micro-06-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103503
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103503
+    },
+    "nodeId": {
+      "value": "micro-06-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103504
+    },
+    "nodeId": {
+      "value": "physiology-08-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103504
+    },
+    "nodeId": {
+      "value": "micro-06-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103601
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103601
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103601
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103602
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103602
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103602
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103603
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103603
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103603
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103604
+    },
+    "nodeId": {
+      "value": "physiology-08-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103604
+    },
+    "nodeId": {
+      "value": "physiology-01-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103604
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103701
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103702
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103703
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103704
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103801
+    },
+    "nodeId": {
+      "value": "cellbio-09-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103802
+    },
+    "nodeId": {
+      "value": "cellbio-09-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103803
+    },
+    "nodeId": {
+      "value": "cellbio-09-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103804
+    },
+    "nodeId": {
+      "value": "cellbio-09-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103901
+    },
+    "nodeId": {
+      "value": "physiology-09-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103902
+    },
+    "nodeId": {
+      "value": "physiology-09-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103903
+    },
+    "nodeId": {
+      "value": "physiology-09-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 103904
+    },
+    "nodeId": {
+      "value": "physiology-09-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104001
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104001
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104001
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104001
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104001
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104002
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104002
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104002
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104002
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104002
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104003
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104003
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104003
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104003
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104003
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104004
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104004
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104004
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104004
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104004
+    },
+    "nodeId": {
+      "value": "physiology-02-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104101
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104101
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104102
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104102
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104103
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104103
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104104
+    },
+    "nodeId": {
+      "value": "cellbio-04-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104104
+    },
+    "nodeId": {
+      "value": "cellbio-04-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104201
+    },
+    "nodeId": {
+      "value": "physiology-10-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104202
+    },
+    "nodeId": {
+      "value": "physiology-10-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104203
+    },
+    "nodeId": {
+      "value": "physiology-10-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104204
+    },
+    "nodeId": {
+      "value": "physiology-10-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104301
+    },
+    "nodeId": {
+      "value": "physiology-10-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104302
+    },
+    "nodeId": {
+      "value": "physiology-10-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104303
+    },
+    "nodeId": {
+      "value": "physiology-10-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104304
+    },
+    "nodeId": {
+      "value": "physiology-10-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104401
+    },
+    "nodeId": {
+      "value": "physiology-10-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104401
+    },
+    "nodeId": {
+      "value": "physiology-01-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104401
+    },
+    "nodeId": {
+      "value": "physiology-10-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104402
+    },
+    "nodeId": {
+      "value": "physiology-10-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104402
+    },
+    "nodeId": {
+      "value": "physiology-01-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104402
+    },
+    "nodeId": {
+      "value": "physiology-10-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104403
+    },
+    "nodeId": {
+      "value": "physiology-10-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104403
+    },
+    "nodeId": {
+      "value": "physiology-01-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104403
+    },
+    "nodeId": {
+      "value": "physiology-10-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104404
+    },
+    "nodeId": {
+      "value": "physiology-10-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104404
+    },
+    "nodeId": {
+      "value": "physiology-01-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104404
+    },
+    "nodeId": {
+      "value": "physiology-10-05"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104501
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104502
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104503
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104504
+    },
+    "nodeId": {
+      "value": "physiology-11-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104601
+    },
+    "nodeId": {
+      "value": "physiology-11-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104602
+    },
+    "nodeId": {
+      "value": "physiology-11-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104603
+    },
+    "nodeId": {
+      "value": "physiology-11-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104604
+    },
+    "nodeId": {
+      "value": "physiology-11-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104701
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104702
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104703
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104704
+    },
+    "nodeId": {
+      "value": "cellbio-11-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104801
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104802
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104803
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104804
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104901
+    },
+    "nodeId": {
+      "value": "zoology-11"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104901
+    },
+    "nodeId": {
+      "value": "zoology-19"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104902
+    },
+    "nodeId": {
+      "value": "zoology-11"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104902
+    },
+    "nodeId": {
+      "value": "zoology-19"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104903
+    },
+    "nodeId": {
+      "value": "zoology-11"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104903
+    },
+    "nodeId": {
+      "value": "zoology-19"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104904
+    },
+    "nodeId": {
+      "value": "zoology-11"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 104904
+    },
+    "nodeId": {
+      "value": "zoology-19"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105001
+    },
+    "nodeId": {
+      "value": "physiology-06-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105002
+    },
+    "nodeId": {
+      "value": "physiology-06-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105003
+    },
+    "nodeId": {
+      "value": "physiology-06-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105004
+    },
+    "nodeId": {
+      "value": "physiology-06-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105101
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105102
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105103
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105104
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105201
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105202
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105203
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105204
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105301
+    },
+    "nodeId": {
+      "value": "physiology-07-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105302
+    },
+    "nodeId": {
+      "value": "physiology-07-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105303
+    },
+    "nodeId": {
+      "value": "physiology-07-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105304
+    },
+    "nodeId": {
+      "value": "physiology-07-01-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105401
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105402
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105403
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105404
+    },
+    "nodeId": {
+      "value": "biochem-07-02-10"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105501
+    },
+    "nodeId": {
+      "value": "cellbio-07-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105501
+    },
+    "nodeId": {
+      "value": "biochem-09-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105502
+    },
+    "nodeId": {
+      "value": "cellbio-07-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105502
+    },
+    "nodeId": {
+      "value": "biochem-09-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105503
+    },
+    "nodeId": {
+      "value": "cellbio-07-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105503
+    },
+    "nodeId": {
+      "value": "biochem-09-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105504
+    },
+    "nodeId": {
+      "value": "cellbio-07-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105504
+    },
+    "nodeId": {
+      "value": "biochem-09-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105601
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105602
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105603
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105604
+    },
+    "nodeId": {
+      "value": "physiology-08-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105701
+    },
+    "nodeId": {
+      "value": "micro-02-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105701
+    },
+    "nodeId": {
+      "value": "cellbio-09-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105702
+    },
+    "nodeId": {
+      "value": "micro-02-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105702
+    },
+    "nodeId": {
+      "value": "cellbio-09-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105703
+    },
+    "nodeId": {
+      "value": "micro-02-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105703
+    },
+    "nodeId": {
+      "value": "cellbio-09-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105704
+    },
+    "nodeId": {
+      "value": "micro-02-01-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105704
+    },
+    "nodeId": {
+      "value": "cellbio-09-02-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105801
+    },
+    "nodeId": {
+      "value": "physiology-10-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105802
+    },
+    "nodeId": {
+      "value": "physiology-10-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105803
+    },
+    "nodeId": {
+      "value": "physiology-10-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105804
+    },
+    "nodeId": {
+      "value": "physiology-10-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105901
+    },
+    "nodeId": {
+      "value": "physiology-02-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105902
+    },
+    "nodeId": {
+      "value": "physiology-02-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105903
+    },
+    "nodeId": {
+      "value": "physiology-02-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 105904
+    },
+    "nodeId": {
+      "value": "physiology-02-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106001
+    },
+    "nodeId": {
+      "value": "physiology-01-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106002
+    },
+    "nodeId": {
+      "value": "physiology-01-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106003
+    },
+    "nodeId": {
+      "value": "physiology-01-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106004
+    },
+    "nodeId": {
+      "value": "physiology-01-06"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106101
+    },
+    "nodeId": {
+      "value": "botany-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106101
+    },
+    "nodeId": {
+      "value": "botany-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106102
+    },
+    "nodeId": {
+      "value": "botany-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106102
+    },
+    "nodeId": {
+      "value": "botany-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106103
+    },
+    "nodeId": {
+      "value": "botany-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106103
+    },
+    "nodeId": {
+      "value": "botany-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106104
+    },
+    "nodeId": {
+      "value": "botany-02-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106104
+    },
+    "nodeId": {
+      "value": "botany-02-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106201
+    },
+    "nodeId": {
+      "value": "physiology-06-07"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106202
+    },
+    "nodeId": {
+      "value": "physiology-06-07"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106203
+    },
+    "nodeId": {
+      "value": "physiology-06-07"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106204
+    },
+    "nodeId": {
+      "value": "physiology-06-07"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106301
+    },
+    "nodeId": {
+      "value": "physiology-06-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106301
+    },
+    "nodeId": {
+      "value": "physiology-06-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106302
+    },
+    "nodeId": {
+      "value": "physiology-06-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106302
+    },
+    "nodeId": {
+      "value": "physiology-06-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106303
+    },
+    "nodeId": {
+      "value": "physiology-06-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106303
+    },
+    "nodeId": {
+      "value": "physiology-06-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106304
+    },
+    "nodeId": {
+      "value": "physiology-06-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106304
+    },
+    "nodeId": {
+      "value": "physiology-06-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106401
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106401
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106401
+    },
+    "nodeId": {
+      "value": "physiology-05-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106402
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106402
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106402
+    },
+    "nodeId": {
+      "value": "physiology-05-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106403
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106403
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106403
+    },
+    "nodeId": {
+      "value": "physiology-05-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106404
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106404
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106404
+    },
+    "nodeId": {
+      "value": "physiology-05-04-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106501
+    },
+    "nodeId": {
+      "value": "physiology-04-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106502
+    },
+    "nodeId": {
+      "value": "physiology-04-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106503
+    },
+    "nodeId": {
+      "value": "physiology-04-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106504
+    },
+    "nodeId": {
+      "value": "physiology-04-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106601
+    },
+    "nodeId": {
+      "value": "physiology-10-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106601
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106602
+    },
+    "nodeId": {
+      "value": "physiology-10-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106602
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106603
+    },
+    "nodeId": {
+      "value": "physiology-10-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106603
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106604
+    },
+    "nodeId": {
+      "value": "physiology-10-01-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106604
+    },
+    "nodeId": {
+      "value": "physiology-10-01-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106701
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106702
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106703
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106704
+    },
+    "nodeId": {
+      "value": "biochem-16-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106801
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106801
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106802
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106802
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106803
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106803
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106804
+    },
+    "nodeId": {
+      "value": "physiology-05-04-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106804
+    },
+    "nodeId": {
+      "value": "physiology-05-04-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106901
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106901
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106901
+    },
+    "nodeId": {
+      "value": "biochem-16-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106901
+    },
+    "nodeId": {
+      "value": "molbio-12-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106901
+    },
+    "nodeId": {
+      "value": "cellbio-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106902
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106902
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106902
+    },
+    "nodeId": {
+      "value": "biochem-16-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106902
+    },
+    "nodeId": {
+      "value": "molbio-12-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106902
+    },
+    "nodeId": {
+      "value": "cellbio-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106903
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106903
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106903
+    },
+    "nodeId": {
+      "value": "biochem-16-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106903
+    },
+    "nodeId": {
+      "value": "molbio-12-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106903
+    },
+    "nodeId": {
+      "value": "cellbio-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106904
+    },
+    "nodeId": {
+      "value": "cellbio-11-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106904
+    },
+    "nodeId": {
+      "value": "cellbio-11-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106904
+    },
+    "nodeId": {
+      "value": "biochem-16-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106904
+    },
+    "nodeId": {
+      "value": "molbio-12-03-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 106904
+    },
+    "nodeId": {
+      "value": "cellbio-02-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107001
+    },
+    "nodeId": {
+      "value": "cellbio-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107001
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107002
+    },
+    "nodeId": {
+      "value": "cellbio-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107002
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107003
+    },
+    "nodeId": {
+      "value": "cellbio-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107003
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107004
+    },
+    "nodeId": {
+      "value": "cellbio-02-02-02"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107004
+    },
+    "nodeId": {
+      "value": "physiology-03-04"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107101
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107101
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107101
+    },
+    "nodeId": {
+      "value": "physiology-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107102
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107102
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107102
+    },
+    "nodeId": {
+      "value": "physiology-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107103
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107103
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107103
+    },
+    "nodeId": {
+      "value": "physiology-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107104
+    },
+    "nodeId": {
+      "value": "physiology-03-03-01"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107104
+    },
+    "nodeId": {
+      "value": "physiology-03-03-03"
+    },
+    "confidence": "high"
+  },
+  {
+    "questionId": {
+      "value": 107104
+    },
+    "nodeId": {
+      "value": "physiology-03"
+    },
+    "confidence": "high"
+  }
+]

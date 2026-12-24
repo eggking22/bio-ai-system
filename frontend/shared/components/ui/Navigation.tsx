@@ -4,7 +4,7 @@ import {auth,type LoginProfile} from "../../api/auth";
 export default function Navigation(){
  const [profile,setProfile]=useState<LoginProfile|null>(null);
  useEffect(()=>{auth<LoginProfile>("me").then(setProfile).catch(()=>{});},[]);
- const links=[[appBase+"graph","知识节点"],[appBase+"question-bank","题库管理"],[appBase+"textbook-search","教材关键词检索"]];
+ const links=[[appBase+"exams",appBase==="/teacher/"?"组卷与发布":"我的试卷"],[appBase+"graph","知识节点"],[appBase+"question-bank","题库管理"],[appBase+"textbook-search","教材关键词检索"]];
  if(appBase==="/teacher/" && profile?.role==="teacher")links.push([appBase+"question-generation","文本出题"],[appBase+"textbook-generation","教材章节出题"],[appBase+"chunk-generation","检索选段出题"],[appBase+"graph-generation","知识图谱出题"]);
  return <header className="relative z-10 flex min-h-16 flex-wrap items-center gap-6 border-b border-slate-200 bg-white px-6 shadow-sm">
  <a href={appBase+"graph"} className="flex items-center gap-3 font-semibold"><span className="grid h-9 w-9 place-items-center rounded-xl bg-blue-600 text-white">生</span>生物竞赛 AI 教辅</a>

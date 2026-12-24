@@ -52,3 +52,8 @@ object QuestionTable:
       enumValue(ReviewStatus.fromString(r.getString("review_status"))),
       r.getTimestamp("created_at").toInstant,Option(r.getTimestamp("updated_at")).map(_.toInstant))
 
+
+  private val reviewSql="UPDATE questions SET review_status=?,updated_at=? WHERE id=?"
+  def setReviewStatus(c:Connection,id:QuestionId,status:ReviewStatus,at:java.time.Instant):IO[Unit]=JdbcSupport.statement(c,reviewSql){p=>p.setString(1,ReviewStatus.toString(status));p.setTimestamp(2,Timestamp.from(at));p.setLong(3,id.value);p.executeUpdate();()}
+  private val lockSql="UPDATE questions SET review_status=review_status WHERE id=?"
+  def lock(c:Connection,id:QuestionId):IO[Unit]=JdbcSupport.statement(c,lockSql){p=>p.setLong(1,id.value);p.executeUpdate();()}

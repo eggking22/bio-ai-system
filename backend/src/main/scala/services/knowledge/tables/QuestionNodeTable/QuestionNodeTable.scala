@@ -28,3 +28,5 @@ object QuestionNodeTable:
         Difficulty.toString(q.content.difficulty),ReviewStatus.toString(q.reviewStatus),ids))
     }
 
+
+  def assignments(c:Connection):IO[List[(Long,NodeId)]]=JdbcSupport.statement(c,listSql)(p=>JdbcSupport.rows(p)(r=>(r.getLong(1),NodeId(r.getString(2)))))

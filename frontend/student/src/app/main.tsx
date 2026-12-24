@@ -1,3 +1,4 @@
+import ExamsPage from "../pages/ExamsPage";
 import TextbookSearchPage from "../pages/TextbookSearchPage";
 import LoginPage from "../pages/LoginPage/index";
 import SessionGate from "../../../shared/components/ui/SessionGate";
@@ -6,5 +7,5 @@ import KnowledgeGraphPage from "../pages/KnowledgeGraphPage/index";
 import QuestionBankPage from "../pages/QuestionBankPage/index";
 import "../../../shared/utils/styles.css";
 if(!location.pathname.startsWith("/student/"))location.replace("/student"+(location.pathname==="/"?"/login":location.pathname));
-document.title=(location.pathname.endsWith("/textbook-search")?"教材关键词检索":location.pathname.endsWith("/login")?"登录":location.pathname.endsWith("/question-bank")?"题库管理":"知识图谱")+" · 生物竞赛 AI 教辅";
-createRoot(document.getElementById("root")!).render(location.pathname.endsWith("/login")?<LoginPage/>:<SessionGate>{location.pathname.endsWith("/textbook-search")?<TextbookSearchPage/>:location.pathname.endsWith("/question-bank")?<QuestionBankPage/>:<KnowledgeGraphPage/>}</SessionGate>);
+document.title=(location.pathname.endsWith("/exams")?"试卷":location.pathname.endsWith("/textbook-search")?"教材关键词检索":location.pathname.endsWith("/login")?"登录":location.pathname.endsWith("/question-bank")?"题库管理":"知识图谱")+" · 生物竞赛 AI 教辅";
+createRoot(document.getElementById("root")!).render(location.pathname.endsWith("/login")?<LoginPage/>:<SessionGate>{location.pathname.endsWith("/exams")?<ExamsPage/>:location.pathname.endsWith("/textbook-search")?<TextbookSearchPage/>:location.pathname.endsWith("/question-bank")?<QuestionBankPage/>:<KnowledgeGraphPage/>}</SessionGate>);

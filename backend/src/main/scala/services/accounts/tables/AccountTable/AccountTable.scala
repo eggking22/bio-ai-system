@@ -17,3 +17,9 @@ object AccountTable:
       JdbcSupport.rows(p)(r=>(LoginProfile(r.getLong(1),r.getString(2),AccountRole.fromString(r.getString(3)).fold(s=>throw new IllegalStateException(s),identity)),r.getString(4))).headOption
     }
 
+
+  private val listProfilesSql="SELECT id,username,role FROM accounts ORDER BY username"
+  def profiles(c:Connection):IO[List[LoginProfile]]=JdbcSupport.statement(c,listProfilesSql)(p=>JdbcSupport.rows(p)(r=>LoginProfile(r.getLong(1),r.getString(2),AccountRole.fromString(r.getString(3)).fold(s=>throw new IllegalStateException(s),identity))))
+  private val lockSql="UPDATE accounts SET username=username WHERE id=?"
+  /** 同一学生跨试卷提交时先锁定稳定存在的账户行，串行更新学习状态。 */
+  def lock(c:Connection,id:Long):IO[Unit]=JdbcSupport.statement(c,lockSql){p=>p.setLong(1,id);p.executeUpdate();()}

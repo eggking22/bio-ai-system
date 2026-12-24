@@ -15,7 +15,7 @@ object Main extends IOApp.Simple:
         NodeTableInitializer.initialize(c,seeds.nodes) *> NodeRelationTableInitializer.initialize(c,seeds.links) *>
         services.questions.api.ImportLegacyQuestionsMessage(seeds.questions,seeds.assignments,seeds.corrections).plan(c)) *>
         learning.transaction(DatabaseInitializer.studentLearning)
-      initialize *> services.textbooks.api.InitializeTextbooksMessage.initialize(ServerConfiguration.load.projectRoot,bank) *>
+      initialize *> bank.transaction(c=>services.exams.api.InitializeExamsMessage().plan(c)) *> services.textbooks.api.InitializeTextbooksMessage.initialize(ServerConfiguration.load.projectRoot,bank) *>
         HttpApiServer.serve(ServerConfiguration.load,bank,learning)
   
       }
